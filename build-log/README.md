@@ -60,6 +60,10 @@ In a separate test, we stopped the only running instance. The system replaced it
 
 We sketched the first server design and worked out what the CLI should report. For example, v3 might fail to start while the original URL keeps serving v2. We plan to report the failed update and show both the last verified release and the version currently running. We still need to test whether retrying an interrupted upload can trigger a duplicate release.
 
+### Can I update the same site from a new computer?
+
+We sketched the sign-in flow. After verifying their email on a new computer, creators would pick an existing app from their list and keep publishing to the same URL. Sharing a project folder with a friend wouldn’t grant access to manage the live app. We plan to test both cases with two separate accounts.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
