@@ -86,6 +86,14 @@ We uploaded a small React + Vite project from a Mac and checked each release at 
 
 A build error left the last working version online. A separate startup failure triggered an automatic rollback. After deleting the uploaded archives and build directories, we restored an earlier image by digest without rebuilding. We removed the test resources. Next we need to distinguish registry failures from build errors in the client.
 
+### A working page with a broken form
+
+We tried nine public examples in our deployment prototype. All nine homepages returned HTTP 200. With the browser limited to each site’s own resources, eight passed the action we checked. The ninth showed a form but could not save a record until the browser could load an external script.
+
+Four examples came from the same to-do app repository. We could add and complete tasks, yet each app was missing its help panel. Including one shared file from the repository root restored all four panels without rebuilding. We removed the test resources.
+
+Next we want the upload preview to name missing files and ask before including anything outside the chosen folder.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
