@@ -8,7 +8,7 @@ The idea is simple. Open your project folder, run a command, and get a link you 
 
 We're still working on it. Our first project will be deploying our own website.
 
-[YouTube](https://www.youtube.com/@deploypop)
+[Build log](https://github.com/deploypop/.github/blob/main/build-log/README.md) · [Architecture](https://github.com/deploypop/.github/blob/main/architecture/README.md) · [YouTube](https://www.youtube.com/@deploypop)
 
 ## 简体中文
 
@@ -18,4 +18,4 @@ We're still working on it. Our first project will be deploying our own website.
 
 产品还在开发中，我们打算先用它部署自己的官网。
 
-[YouTube](https://www.youtube.com/@deploypop)
+[开发日志](https://github.com/deploypop/.github/blob/main/build-log/README.zh-CN.md) · [架构图](https://github.com/deploypop/.github/blob/main/architecture/README.zh-CN.md) · [YouTube](https://www.youtube.com/@deploypop)
