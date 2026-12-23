@@ -110,6 +110,14 @@ With the database stopped, the API still answered its liveness check, while read
 
 These tests cover the server and database model. Sign-in and deployments are still to come. Next we will connect email verification and device sessions.
 
+### One workspace across two devices
+
+We made the [CLI repository](https://github.com/deploypop/cli) public and connected email sign-in to the Go server. We tested the flow with a local inbox and a TLS test mail server. We have yet to verify delivery to external inboxes.
+
+Two concurrent sign-ins for the same email created one personal workspace and two independent sessions. Reusing a code failed. Signing out of one session left the other active. In a terminal on macOS, we also verified that the CLI stored the token in Keychain and removed it on logout.
+
+The next checks are external mail delivery and linking a local project to the right workspace.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
