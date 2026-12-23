@@ -24,7 +24,13 @@ We tested Zot with local disk and then with object storage. We manually pushed t
 
 A one-line page change took the bucket from 873,622 to 875,816 bytes. The releases shared a base layer, so keeping the second version added just 2,194 bytes in this example. A dependency change could add much more.
 
-We also restarted Zot with an empty local data directory, retrieved both versions from object storage and verified the checksum of a 32 MiB test file. We’re keeping local disk for now. Next we’ll test whether Dokploy can deploy a pinned digest and keep the previous version available if an update fails.
+We also restarted Zot with an empty local data directory, retrieved both versions from object storage and verified the checksum of a 32 MiB test file. We’ve switched the MVP registry to private object storage so we can avoid moving the images later.
+
+### Is the first response from the new version enough?
+
+We used a temporary Dokploy instance to deploy v1 and v2 at the same internal HTTPS address. All 61 requests during the update returned 200. After we first saw v2, some requests still reached v1. We need to wait for the rollout to settle and check the version repeatedly.
+
+We then made v3 fail at startup. Swarm rolled back automatically, and all 81 samples returned v2. Dokploy still had v3 saved as the image source. We corrected it to v2 without triggering another deployment, then deliberately restored v1 by digest. Next we’ll integrate those checks into the release service. Public HTTPS remains untested.
 
 ## 2026-12-22
 
