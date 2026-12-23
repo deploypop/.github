@@ -8,11 +8,19 @@ We're building a CLI to publish an existing web app from its project folder. The
 
 ### Isolated builds and image delivery
 
-In a three-machine test, the CLI reached image delivery for a static site, a Vite project and a Node.js service. A separate test harness pulled each image by digest and checked the running version. Automatic rollout is still pending.
+In a three-machine test, the CLI reached image delivery for a static site, a Vite project and a Node.js service. A separate test harness pulled each image by digest and checked the running version. At this stage the CLI stopped after image delivery.
 
 The first React build fetched 19 package archives. A one-line edit reused all 19, but total build and push time barely changed. Adding a dependency fetched one more archive. A deliberately broken build produced no deployment job, and the previous test container still returned the same page and script.
 
-We preloaded the base image. Next we will connect the publisher and verify the new revision at the same address.
+We preloaded the base image. The next test below covers publishing at the same address.
+
+### Verified updates and rollback
+
+A private three-machine test took a static site, a Vite app and a Node.js service from the CLI to verified HTTPS responses. We changed one line in the service and saw the new version at the same address. A broken build and a startup failure both left the previous version in place.
+
+Selecting v1 created a new release from its original image in 9.5 seconds, with no rebuild. In a separate test, the candidate passed its first three checks, then returned HTTP 503 on the regular route. The publisher restored the last verified version. Requests can still fail briefly during that switch.
+
+Next we want to check what happens after verification if the running process exits. This test had no public endpoint.
 
 ## 2026-12-23
 
