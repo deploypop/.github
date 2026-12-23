@@ -68,11 +68,15 @@ We sketched the sign-in flow. After verifying their email on a new computer, cre
 
 We sketched the upload and build queue. In this design, the CLI gets a release ID before sending files. When it reconnects, it checks that ID first. If the upload finished and the build is queued, the CLI resumes showing progress. For a partial upload, the first version would resend the same archive from the beginning under the same release ID. We plan to test both cases.
 
-### Does a one-line edit require downloading every dependency again?
+### A one-line edit with cached dependencies
 
-We tried a small Vite project with no lockfile on a local machine. We generated a temporary lockfile, downloaded the 14 packages needed on that platform and checked their integrity. Offline installation failed with an empty cache. We then seeded three fresh task caches from those same archives. All three offline builds succeeded, including one with an install script enabled.
+In our Linux prototype, we changed one line in each of five sample projects. None of the rebuilds contacted the public npm registry.
 
-Next we’ll repeat the test on Linux with gVisor and check that two apps can use their own caches without affecting each other.
+We started with a local Vite project without a lockfile. Installation failed with an empty offline cache. After we verified 14 packages and copied them into fresh task caches, all three builds passed.
+
+On Linux, the first React + Vite build downloaded 18 packages and took 17.67 seconds from project detection to image packaging. The one-line update took 8.10 seconds. Adding clsx fetched just one new archive of 3,936 bytes, plus its metadata. Two small projects saved traffic but took slightly longer to rebuild. Each version was measured once.
+
+We simulated uploads and tested six examples, including a plain HTML site. All 17 versions passed private HTTP checks after the runtime pulled each image by digest. Two test apps could reuse a public package without seeing each other’s private markers. We removed the test resources. Next we need to handle install scripts that fetch extra files and connect the real upload path.
 
 ## 2026-12-22
 
