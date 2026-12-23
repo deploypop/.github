@@ -50,6 +50,12 @@ We compared three ways to manage releases today. Suppose an app moves from v1 to
 
 We want creators to pick a release from their history. Next we’ll test an update, sleep, wake-up and rollback in sequence, then check which version actually serves the original URL.
 
+### Can we restore a specific release after an app wakes up?
+
+We ran the test above with a sample Node.js app. When v3 failed to start, the original URL kept serving v2. After the app went to sleep, 12 concurrent requests triggered one wake-up and all received v2. The previous service configuration still pointed to v2 with zero replicas. We selected the v1 image from release history and verified that the same HTTPS URL served v1 again.
+
+In a separate test, we stopped the only running instance. The system replaced it on the same host, and 2 of 70 requests returned HTTP 502. Next we’ll work on handling requests during recovery and retrying interrupted releases safely. These tests used a private endpoint.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
