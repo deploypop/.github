@@ -118,6 +118,14 @@ Two concurrent sign-ins for the same email created one personal workspace and tw
 
 The next checks are external mail delivery and linking a local project to the right workspace.
 
+### Source uploads from a project folder
+
+Local tests took static, Vite and Node.js projects from a folder to the build queue. The CLI now shows the files and destination before upload. Builds and live deployment are still pending.
+
+We changed one line in the static site and submitted it again. The same app received a second version. We inspected all four ZIPs and found none of the test environment files, logs or local databases. The filters can still miss credentials embedded in code. In a separate retry test, sending the same archive twice created one build job.
+
+Next we will connect an isolated builder and check that a failed build leaves the verified version in place.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
