@@ -56,6 +56,10 @@ We ran the test above with a sample Node.js app. When v3 failed to start, the or
 
 In a separate test, we stopped the only running instance. The system replaced it on the same host, and 2 of 70 requests returned HTTP 502. Next we’ll work on handling requests during recovery and retrying interrupted releases safely. These tests used a private endpoint.
 
+### If an update fails, does the original link still work?
+
+We sketched the first server design and worked out what the CLI should report. For example, v3 might fail to start while the original URL keeps serving v2. We plan to report the failed update and show both the last verified release and the version currently running. We still need to test whether retrying an interrupted upload can trigger a duplicate release.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
