@@ -64,6 +64,10 @@ We sketched the first server design and worked out what the CLI should report. F
 
 We sketched the sign-in flow. After verifying their email on a new computer, creators would pick an existing app from their list and keep publishing to the same URL. Sharing a project folder with a friend wouldn’t grant access to manage the live app. We plan to test both cases with two separate accounts.
 
+### What happens if the connection drops during upload?
+
+We sketched the upload and build queue. In this design, the CLI gets a release ID before sending files. When it reconnects, it checks that ID first. If the upload finished and the build is queued, the CLI resumes showing progress. For a partial upload, the first version would resend the same archive from the beginning under the same release ID. We plan to test both cases.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
