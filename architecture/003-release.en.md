@@ -1,6 +1,6 @@
 # 003 · Build and release
 
-[简体中文](./003-release.zh-CN.md) · [SVG](./003-release.en.svg) · [PNG](./003-release.en.png)
+[简体中文](./003-release.zh-CN.md) · [SVG](./003-release.en.svg) · [PNG](./003-release.en.png) · [003-1 · Build sandbox and image delivery](./README.md#003-1-build-sandbox-and-image-delivery)
 
 Imagine changing a button in a Node.js app from “Submit” to “Send inquiry.” What should happen between running `deploypop` in your project folder and seeing the new button at the same URL?
 
@@ -10,7 +10,7 @@ Imagine changing a button in a Node.js app from “Submit” to “Send inquiry.
 
 ## Follow one change through the system
 
-The solid arrow represents a tested Swarm scheduling path. Dashed arrows are planned integrations. The build agent and private registry are proposals. The registry location is undecided. The HTTPS response comes through the app gateway, so each app can keep its own port private.
+The solid arrow represents a tested Swarm scheduling path. Dashed arrows are planned integrations. The build agent and private registry are proposals. Diagram 003-1 proposes testing the registry on the control host. The HTTPS response comes through the app gateway, so each app can keep its own port private.
 
 | Step | What happens | Responsibility |
 | --- | --- | --- |

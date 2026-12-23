@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" lang="en" role="img" aria-labelledby="title desc">
+<title id="title">DeployPop 003-1 · Build sandbox and image delivery</title>
+<desc id="desc">Proposed design. The build host isolates user scripts and validates outputs before publishing. A private registry on the control host stores one repository per app. The runtime pulls an exact image. User code gets no platform credentials.</desc>
+<defs><marker id="tip" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L12 6 0 12Z" fill="#181818"/></marker></defs>
+<rect width="1600" height="1000" fill="white"/><g font-family="Arial, PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<text x="40" y="64" font-size="41" font-weight="700" text-anchor="start" fill="#181818">DeployPop</text>
+<path d="M279 30v42" stroke="#181818" fill="none" stroke-width="1.6" />
+<text x="309" y="62" font-size="34" font-weight="650" text-anchor="start" fill="#181818">003-1   Build sandbox and image delivery</text>
+<text x="1560" y="60" font-size="21" font-weight="500" text-anchor="end" fill="#181818">Proposed design   /   v0.1   /   2026-12-23</text>
+<path d="M40 90H1560" stroke="#181818" fill="none" stroke-width="2" />
+<circle cx="50" cy="130" r="8" stroke="#181818" stroke-width="2" fill="#181818"/>
+<text x="69" y="137" font-size="21" font-weight="400" text-anchor="start" fill="#181818">Ready</text>
+<circle cx="192" cy="130" r="8" stroke="#181818" stroke-width="2" fill="#fff"/>
+<path d="M192 122a8 8 0 0 0 0 16Z" fill="#181818"/>
+<text x="211" y="137" font-size="21" font-weight="400" text-anchor="start" fill="#181818">Prototype tested</text>
+<circle cx="424" cy="130" r="8" stroke="#181818" stroke-width="2" fill="#fff"/>
+<text x="443" y="137" font-size="21" font-weight="400" text-anchor="start" fill="#181818">Pending</text>
+<rect x="667" y="116" width="43" height="28" rx="4" fill="#fff" stroke="#181818" stroke-width="2"/>
+<rect x="671" y="120" width="35" height="20" rx="2" fill="#fff" stroke="#181818" stroke-width="1"/>
+<text x="723" y="137" font-size="20" font-weight="400" text-anchor="start" fill="#181818">User code boundary</text>
+<path d="M1080 130h61" stroke="#181818" fill="none" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="1155" y="137" font-size="20" font-weight="400" text-anchor="start" fill="#181818">Connected</text>
+<path d="M1342 130h61" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
+<text x="1417" y="137" font-size="20" font-weight="400" text-anchor="start" fill="#181818">Planned</text>
+<rect x="40" y="184" width="408" height="650" rx="14" fill="#fff" stroke="#181818" stroke-width="2.5"/>
+<path d="M40 252h408" stroke="#181818" fill="none" stroke-width="2" />
+<text x="244" y="229" font-size="28" font-weight="700" text-anchor="middle" fill="#181818">Build host</text>
+<rect x="596" y="184" width="408" height="650" rx="14" fill="#fff" stroke="#181818" stroke-width="2.5"/>
+<path d="M596 252h408" stroke="#181818" fill="none" stroke-width="2" />
+<text x="800" y="229" font-size="28" font-weight="700" text-anchor="middle" fill="#181818">Control host</text>
+<rect x="1152" y="184" width="408" height="650" rx="14" fill="#fff" stroke="#181818" stroke-width="2.5"/>
+<path d="M1152 252h408" stroke="#181818" fill="none" stroke-width="2" />
+<text x="1356" y="229" font-size="28" font-weight="700" text-anchor="middle" fill="#181818">Runtime host</text>
+<rect x="62" y="276" width="364" height="116" rx="9" fill="#fff" stroke="#181818" stroke-width="2"/>
+<circle cx="88" cy="308" r="8" stroke="#181818" stroke-width="2" fill="#fff"/>
+<text x="244" y="316" font-size="22" font-weight="700" text-anchor="middle" fill="#181818">Build agent</text>
+<text x="244" y="354" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">Claim job and provision sandbox</text>
+<rect x="62" y="454" width="364" height="144" rx="9" fill="#fff" stroke="#181818" stroke-width="2"/>
+<rect x="68" y="460" width="352" height="132" rx="5" fill="#fff" stroke="#181818" stroke-width="1"/>
+<circle cx="88" cy="486" r="8" stroke="#181818" stroke-width="2" fill="#fff"/>
+<path d="M88 478a8 8 0 0 0 0 16Z" fill="#181818"/>
+<text x="244" y="494" font-size="22" font-weight="700" text-anchor="middle" fill="#181818">gVisor build sandbox</text>
+<text x="244" y="532" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">Run user build scripts here</text>
+<text x="244" y="565" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">No platform keys or Docker socket</text>
+<rect x="62" y="670" width="364" height="140" rx="9" fill="#fff" stroke="#181818" stroke-width="2"/>
+<circle cx="88" cy="702" r="8" stroke="#181818" stroke-width="2" fill="#fff"/>
+<text x="244" y="710" font-size="22" font-weight="700" text-anchor="middle" fill="#181818">Image publisher</text>
+<text x="244" y="748" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">Validate files and package safely</text>
+<text x="244" y="781" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">Publish only to this app’s repo</text>
+<path d="M244 392V447" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
+<text x="334" y="430" font-size="18" font-weight="500" text-anchor="middle" fill="#181818">Source copy</text>
+<path d="M244 598V663" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
+<text x="335" y="642" font-size="18" font-weight="500" text-anchor="middle" fill="#181818">Files only</text>
+<rect x="618" y="276" width="364" height="116" rx="9" fill="#fff" stroke="#181818" stroke-width="2"/>
+<circle cx="644" cy="308" r="8" stroke="#181818" stroke-width="2" fill="#fff"/>
+<text x="800" y="316" font-size="22" font-weight="700" text-anchor="middle" fill="#181818">DeployPop release API</text>
+<text x="800" y="354" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">Authorize and record the release</text>
+<rect x="618" y="454" width="364" height="144" rx="9" fill="#fff" stroke="#181818" stroke-width="2"/>
+<circle cx="644" cy="486" r="8" stroke="#181818" stroke-width="2" fill="#181818"/>
+<text x="800" y="494" font-size="22" font-weight="700" text-anchor="middle" fill="#181818">Dokploy + Swarm</text>
+<text x="800" y="532" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">Manage services and placement</text>
+<text x="800" y="565" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">Digest-based rollout still to test</text>
+<rect x="618" y="670" width="364" height="140" rx="9" fill="#fff" stroke="#181818" stroke-width="2"/>
+<circle cx="644" cy="702" r="8" stroke="#181818" stroke-width="2" fill="#fff"/>
+<text x="800" y="710" font-size="22" font-weight="700" text-anchor="middle" fill="#181818">Private registry</text>
+<text x="800" y="748" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">One repository per app</text>
+<text x="800" y="781" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">apps/a/web     ·     apps/b/web</text>
+<path d="M800 392V447" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
+<text x="885" y="430" font-size="18" font-weight="500" text-anchor="middle" fill="#181818">Digest</text>
+<path d="M800 670V605" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
+<text x="884" y="642" font-size="18" font-weight="500" text-anchor="middle" fill="#181818">Read only</text>
+<rect x="1174" y="454" width="364" height="144" rx="9" fill="#fff" stroke="#181818" stroke-width="2"/>
+<circle cx="1200" cy="486" r="8" stroke="#181818" stroke-width="2" fill="#181818"/>
+<text x="1356" y="494" font-size="22" font-weight="700" text-anchor="middle" fill="#181818">Docker + gVisor</text>
+<text x="1356" y="532" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">Host pulls and starts the image</text>
+<text x="1356" y="565" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">Cold pull still to test</text>
+<rect x="1174" y="670" width="364" height="140" rx="9" fill="#fff" stroke="#181818" stroke-width="2"/>
+<rect x="1180" y="676" width="352" height="128" rx="5" fill="#fff" stroke="#181818" stroke-width="1"/>
+<circle cx="1200" cy="702" r="8" stroke="#181818" stroke-width="2" fill="#fff"/>
+<path d="M1200 694a8 8 0 0 0 0 16Z" fill="#181818"/>
+<text x="1356" y="710" font-size="22" font-weight="700" text-anchor="middle" fill="#181818">gVisor app sandbox</text>
+<text x="1356" y="748" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">Private network and limits</text>
+<text x="1356" y="781" font-size="19" font-weight="400" text-anchor="middle" fill="#181818">No registry credentials in the app</text>
+<path d="M1356 598V663" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
+<text x="1446" y="642" font-size="18" font-weight="500" text-anchor="middle" fill="#181818">Start app</text>
+<path d="M618 318H433" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
+<text x="522" y="300" font-size="18" font-weight="500" text-anchor="middle" fill="#181818">Build job</text>
+<path d="M426 374H611" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
+<text x="522" y="357" font-size="18" font-weight="500" text-anchor="middle" fill="#181818">Report digest</text>
+<path d="M426 742H611" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
+<text x="522" y="725" font-size="18" font-weight="500" text-anchor="middle" fill="#181818">Push image</text>
+<path d="M982 510H1167" stroke="#181818" fill="none" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="1079" y="490" font-size="18" font-weight="500" text-anchor="middle" fill="#181818">Schedule</text>
+<path d="M982 744H1080V568H1167" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
+<text x="1077" y="765" font-size="18" font-weight="500" text-anchor="middle" fill="#181818">Read only</text>
+<path d="M1194 295v91" stroke="#181818" fill="none" stroke-width="3" />
+<text x="1212" y="321" font-size="22" font-weight="650" text-anchor="start" fill="#181818">Pin the exact version</text>
+<text x="1212" y="354" font-size="18" font-weight="400" text-anchor="start" fill="#181818">Tags help people find a version.</text>
+<text x="1212" y="382" font-size="18" font-weight="400" text-anchor="start" fill="#181818">Digests pin its contents.</text>
+<path d="M40 869H1560" stroke="#181818" fill="none" stroke-width="2" />
+<text x="41" y="913" font-size="24" font-weight="700" text-anchor="start" fill="#181818">Access rules</text>
+<text x="242" y="913" font-size="21" font-weight="400" text-anchor="start" fill="#181818">Platform processes hold credentials. User scripts supply files and cannot select a repository or control host Docker.</text>
+<text x="41" y="964" font-size="24" font-weight="700" text-anchor="start" fill="#181818">On failure</text>
+<text x="242" y="964" font-size="21" font-weight="400" text-anchor="start" fill="#181818">Stop before rollout if the build, checks or push fail. Record the source digest, image digest and verification result.</text>
+</g></svg>

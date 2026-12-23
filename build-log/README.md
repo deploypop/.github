@@ -12,7 +12,11 @@ We ran 20 small Node.js test services on one host. Each had a gVisor sandbox and
 
 We also ran an offline npm build without third-party dependencies. The next question is how to connect that isolated build to a real release. Our [release sketch](../architecture/003-release.en.md) shows a proposed handoff. A trusted process packages the build output, then Dokploy deploys the image.
 
-**Next test** — Publish v1 over HTTPS, update the same URL to v2, then break the v3 build and check that visitors still get v2.
+**End-to-end test** — Publish v1 over HTTPS, update the same URL to v2, then break the v3 build and check that visitors still get v2.
+
+### Does a creator need a Git repository to deploy?
+
+We drew [a closer look at the build and image handoff](../architecture/README.md#003-1-build-sandbox-and-image-delivery). The proposed CLI uploads a snapshot from the project folder. Each app gets its own image repository inside one shared registry. Our next integration check is whether a worker without a cached image can pull the exact version built for that app.
 
 ## 2026-12-22
 

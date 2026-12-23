@@ -17,3 +17,13 @@ A solid dot marks a capability we have in place. A half-filled dot marks a contr
 [Read the walkthrough and implementation references](./003-release.en.md) · [SVG](./003-release.en.svg) · [PNG](./003-release.en.png)
 
 ![Proposed release sequence from a project folder to a verified URL.](./003-release.en.png)
+
+## 003-1 Build sandbox and image delivery
+
+[SVG](./003-1-delivery.en.svg) · [PNG](./003-1-delivery.en.png)
+
+![A sandbox exports files. A trusted publisher packages an image. The runtime host pulls it by digest.](./003-1-delivery.en.png)
+
+This sketch expands the build and delivery steps in 003. In the proposed flow, a creator starts with a local project snapshot and skips Git setup. We plan to try one private registry on the existing control host, with a repository for each app’s web service. A new release adds a version to that repository.
+
+Build scripts run inside a sandbox. A separate platform process checks and packages the output. The runtime host pulls the image, keeping registry credentials out of the app. We have tested offline builds and Swarm scheduling separately. The image handoff still needs an end-to-end test.
