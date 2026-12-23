@@ -44,6 +44,12 @@ We tested two sample apps with separate data. Each could reach its own service, 
 
 We compared the settings actually in effect after launch, an update, a rollback and a wake-up. Checking only the first deployment would miss changes. Next we’ll make these checks part of every release and test access with two separate user accounts before opening registration.
 
+### What does “previous version” mean after an app wakes up?
+
+We compared three ways to manage releases today. Suppose an app moves from v1 to v2, goes to sleep and wakes up. Undoing the last service change could put the app back to sleep with v2 still selected.
+
+We want creators to pick a release from their history. Next we’ll test an update, sleep, wake-up and rollback in sequence, then check which version actually serves the original URL.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
