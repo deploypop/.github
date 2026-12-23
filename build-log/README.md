@@ -38,6 +38,12 @@ We tested a small app on a temporary domain with a publicly trusted HTTPS certif
 
 In the laptop test, the median response time was about 2.45 seconds. We also set the idle timer to eight seconds. An eleven-second request finished before the app went back to sleep. The image was already on the worker. Next we want to measure a wake-up that requires an image pull. We’ve removed the temporary public endpoint.
 
+### Do two apps stay isolated after an update?
+
+We tested two sample apps with separate data. Each could reach its own service, and neither could reach the other over the private network. When we placed a test client on the other network, the database still rejected the wrong identity.
+
+We compared the settings actually in effect after launch, an update, a rollback and a wake-up. Checking only the first deployment would miss changes. Next we’ll make these checks part of every release and test access with two separate user accounts before opening registration.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
