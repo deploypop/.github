@@ -68,6 +68,12 @@ We sketched the sign-in flow. After verifying their email on a new computer, cre
 
 We sketched the upload and build queue. In this design, the CLI gets a release ID before sending files. When it reconnects, it checks that ID first. If the upload finished and the build is queued, the CLI resumes showing progress. For a partial upload, the first version would resend the same archive from the beginning under the same release ID. We plan to test both cases.
 
+### Does a one-line edit require downloading every dependency again?
+
+We tried a small Vite project with no lockfile on a local machine. We generated a temporary lockfile, downloaded the 14 packages needed on that platform and checked their integrity. Offline installation failed with an empty cache. We then seeded three fresh task caches from those same archives. All three offline builds succeeded, including one with an install script enabled.
+
+Next we’ll repeat the test on Linux with gVisor and check that two apps can use their own caches without affecting each other.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
