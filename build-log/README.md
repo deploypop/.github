@@ -4,6 +4,16 @@
 
 We're building a CLI to publish an existing web app from its project folder. These notes cover what we tried, what we learned and what we want to test next.
 
+## 2026-12-24
+
+### Isolated builds and image delivery
+
+In a three-machine test, the CLI reached image delivery for a static site, a Vite project and a Node.js service. A separate test harness pulled each image by digest and checked the running version. Automatic rollout is still pending.
+
+The first React build fetched 19 package archives. A one-line edit reused all 19, but total build and push time barely changed. Adding a dependency fetched one more archive. A deliberately broken build produced no deployment job, and the previous test container still returned the same page and script.
+
+We preloaded the base image. Next we will connect the publisher and verify the new revision at the same address.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
