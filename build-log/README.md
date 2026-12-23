@@ -94,6 +94,14 @@ Four examples came from the same to-do app repository. We could add and complete
 
 Next we want the upload preview to name missing files and ask before including anything outside the chosen folder.
 
+### Files after a Kanboard upgrade
+
+In a private prototype, one command deployed an unmodified Kanboard project with a new PostgreSQL database and file storage in 40.82 seconds. This run used a prepared platform and rules specific to Kanboard. The timer stopped when the HTTPS health check reached the database.
+
+In a separate run, we upgraded from 1.2.59 to 1.2.60, then recreated both containers on the same host with their original volumes. After each step, the owner signed in again, opened the task and downloaded an identical CSV. A second user received 403 for both the task and the file. Signed-out visitors were redirected to sign in.
+
+The upgrade produced two 502 responses and one timeout. Both versions used the same database schema. We cleaned up the test resources. Next we want to test a schema change and restore the database and attachments together.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
