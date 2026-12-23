@@ -66,7 +66,9 @@ We sketched the sign-in flow. After verifying their email on a new computer, cre
 
 ### What happens if the connection drops during upload?
 
-We sketched the upload and build queue. In this design, the CLI gets a release ID before sending files. When it reconnects, it checks that ID first. If the upload finished and the build is queued, the CLI resumes showing progress. For a partial upload, the first version would resend the same archive from the beginning under the same release ID. We plan to test both cases.
+We tested two disconnects in the prototype. Each produced one build job, claimed once.
+
+We cut the connection about 60% into an upload. The client checked the release ID and sent the same archive again from the beginning. In a second test, the server queued the build and closed the connection before sending its response. The client checked the release ID, found the queued job and skipped the upload.
 
 ### A one-line edit with cached dependencies
 
@@ -77,6 +79,12 @@ We started with a local Vite project without a lockfile. Installation failed wit
 On Linux, the first React + Vite build downloaded 18 packages and took 17.67 seconds from project detection to image packaging. The one-line update took 8.10 seconds. Adding clsx fetched just one new archive of 3,936 bytes, plus its metadata. Two small projects saved traffic but took slightly longer to rebuild. Each version was measured once.
 
 We simulated uploads and tested six examples, including a plain HTML site. All 17 versions passed private HTTP checks after the runtime pulled each image by digest. Two test apps could reuse a public package without seeing each other’s private markers. We removed the test resources. Next we need to handle install scripts that fetch extra files and connect the real upload path.
+
+### From a project folder to private HTTPS
+
+We uploaded a small React + Vite project from a Mac and checked each release at the same private HTTPS address. The first attempt lost its connection while checking the image registry. After reconnecting and adding retry logic, we ran the same upload again with an empty dependency cache. It took 25.34 seconds from packaging to verifying the page and its script. A one-line update took 21.24 seconds. We timed each case once.
+
+A build error left the last working version online. A separate startup failure triggered an automatic rollback. After deleting the uploaded archives and build directories, we restored an earlier image by digest without rebuilding. We removed the test resources. Next we need to distinguish registry failures from build errors in the client.
 
 ## 2026-12-22
 
