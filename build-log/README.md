@@ -30,7 +30,13 @@ We also restarted Zot with an empty local data directory, retrieved both version
 
 We used a temporary Dokploy instance to deploy v1 and v2 at the same internal HTTPS address. All 61 requests during the update returned 200. After we first saw v2, some requests still reached v1. We need to wait for the rollout to settle and check the version repeatedly.
 
-We then made v3 fail at startup. Swarm rolled back automatically, and all 81 samples returned v2. Dokploy still had v3 saved as the image source. We corrected it to v2 without triggering another deployment, then deliberately restored v1 by digest. Next we’ll integrate those checks into the release service. Public HTTPS remains untested.
+We then made v3 fail at startup. Swarm rolled back automatically, and all 81 samples returned v2. Dokploy still had v3 saved as the image source. We corrected it to v2 without triggering another deployment, then deliberately restored v1 by digest. We still need to integrate those checks into the release service.
+
+### What happens when someone visits a sleeping app?
+
+We tested a small app on a temporary domain with a publicly trusted HTTPS certificate. While the app had zero running instances, the gateway stayed available. We ran two bursts of 21 concurrent requests. Each burst started one instance, all requests succeeded, and the app recorded the single POST once per burst.
+
+In the laptop test, the median response time was about 2.45 seconds. We also set the idle timer to eight seconds. An eleven-second request finished before the app went back to sleep. The image was already on the worker. Next we want to measure a wake-up that requires an image pull. We’ve removed the temporary public endpoint.
 
 ## 2026-12-22
 
