@@ -102,6 +102,14 @@ In a separate run, we upgraded from 1.2.59 to 1.2.60, then recreated both contai
 
 The upgrade produced two 502 responses and one timeout. Both versions used the same database schema. We cleaned up the test resources. Next we want to test a schema change and restore the database and attachments together.
 
+### The first Go server checks
+
+We published the [Go server](https://github.com/deploypop/server) and tested the first 12 platform tables on PostgreSQL 16. The checks passed locally and on [Linux CI](https://github.com/deploypop/server/actions/runs/51321004503).
+
+With the database stopped, the API still answered its liveness check, while readiness returned 503. A failed second release left the first verified version in place. A different workspace could not read the app.
+
+These tests cover the server and database model. Sign-in and deployments are still to come. Next we will connect email verification and device sessions.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
