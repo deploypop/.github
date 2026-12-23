@@ -18,6 +18,10 @@ We also ran an offline npm build without third-party dependencies. The next ques
 
 We drew [a closer look at the build and image handoff](../architecture/README.md#003-1-build-sandbox-and-image-delivery). The proposed CLI uploads a snapshot from the project folder. Each app gets its own image repository inside one shared registry. Our next integration check is whether a worker without a cached image can pull the exact version built for that app.
 
+### Can object storage hold our images?
+
+We compared saving a full archive for each release with keeping the registry API and storing layers and manifests in object storage. Archives can repeat the same base layers. A registry backed by object storage could free up local disk, though Docker would still cache images. We plan to change a few lines in a second release, measure the extra bytes stored and test a pull with an empty cache.
+
 ## 2026-12-22
 
 ### What will leave my laptop?
