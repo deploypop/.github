@@ -6,10 +6,10 @@
 <text x="40" y="64" font-size="41" font-weight="700" text-anchor="start" fill="#181818">DeployPop</text>
 <path d="M279 30v42" stroke="#181818" fill="none" stroke-width="1.6" />
 <text x="309" y="62" font-size="34" font-weight="650" text-anchor="start" fill="#181818">003-1   构建沙箱与镜像交付</text>
-<text x="1560" y="60" font-size="21" font-weight="500" text-anchor="end" fill="#181818">方案草图   /   v0.1   /   2026-12-23</text>
+<text x="1560" y="60" font-size="21" font-weight="500" text-anchor="end" fill="#181818">方案草图   /   v0.2   /   2026-12-23</text>
 <path d="M40 90H1560" stroke="#181818" fill="none" stroke-width="2" />
 <circle cx="50" cy="130" r="8" stroke="#181818" stroke-width="2" fill="#181818"/>
-<text x="69" y="137" font-size="21" font-weight="400" text-anchor="start" fill="#181818">已就绪</text>
+<text x="69" y="137" font-size="21" font-weight="400" text-anchor="start" fill="#181818">已安装</text>
 <circle cx="192" cy="130" r="8" stroke="#181818" stroke-width="2" fill="#fff"/>
 <path d="M192 122a8 8 0 0 0 0 16Z" fill="#181818"/>
 <text x="211" y="137" font-size="21" font-weight="400" text-anchor="start" fill="#181818">原型已验证</text>
@@ -61,8 +61,8 @@
 <text x="800" y="532" font-size="21" font-weight="400" text-anchor="middle" fill="#181818">管理应用与调度任务</text>
 <text x="800" y="565" font-size="21" font-weight="400" text-anchor="middle" fill="#181818">按镜像摘要部署待验证</text>
 <rect x="618" y="670" width="364" height="140" rx="9" fill="#fff" stroke="#181818" stroke-width="2"/>
-<circle cx="644" cy="702" r="8" stroke="#181818" stroke-width="2" fill="#fff"/>
-<text x="800" y="710" font-size="24" font-weight="700" text-anchor="middle" fill="#181818">共享私有镜像仓库</text>
+<circle cx="644" cy="702" r="8" stroke="#181818" stroke-width="2" fill="#181818"/>
+<text x="800" y="710" font-size="24" font-weight="700" text-anchor="middle" fill="#181818">私有镜像仓库 · Zot</text>
 <text x="800" y="748" font-size="21" font-weight="400" text-anchor="middle" fill="#181818">每个应用独立存放版本</text>
 <text x="800" y="781" font-size="21" font-weight="400" text-anchor="middle" fill="#181818">apps/a/web     ·     apps/b/web</text>
 <path d="M800 392V447" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
@@ -73,7 +73,7 @@
 <circle cx="1200" cy="486" r="8" stroke="#181818" stroke-width="2" fill="#181818"/>
 <text x="1356" y="494" font-size="24" font-weight="700" text-anchor="middle" fill="#181818">Docker + gVisor</text>
 <text x="1356" y="532" font-size="21" font-weight="400" text-anchor="middle" fill="#181818">主机负责拉取与启动</text>
-<text x="1356" y="565" font-size="21" font-weight="400" text-anchor="middle" fill="#181818">无缓存拉取私有镜像待验证</text>
+<text x="1356" y="565" font-size="21" font-weight="400" text-anchor="middle" fill="#181818">已按摘要拉取并回退版本</text>
 <rect x="1174" y="670" width="364" height="140" rx="9" fill="#fff" stroke="#181818" stroke-width="2"/>
 <rect x="1180" y="676" width="352" height="128" rx="5" fill="#fff" stroke="#181818" stroke-width="1"/>
 <circle cx="1200" cy="702" r="8" stroke="#181818" stroke-width="2" fill="#fff"/>
@@ -81,18 +81,18 @@
 <text x="1356" y="710" font-size="24" font-weight="700" text-anchor="middle" fill="#181818">gVisor 应用沙箱</text>
 <text x="1356" y="748" font-size="21" font-weight="400" text-anchor="middle" fill="#181818">独立网络与资源限额</text>
 <text x="1356" y="781" font-size="21" font-weight="400" text-anchor="middle" fill="#181818">不注入镜像仓库凭据</text>
-<path d="M1356 598V663" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
+<path d="M1356 598V663" stroke="#181818" fill="none" stroke-width="2.5" marker-end="url(#tip)"/>
 <text x="1446" y="642" font-size="20" font-weight="500" text-anchor="middle" fill="#181818">启动应用</text>
 <path d="M618 318H433" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
 <text x="522" y="300" font-size="20" font-weight="500" text-anchor="middle" fill="#181818">任务与源码</text>
 <path d="M426 374H611" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
 <text x="522" y="357" font-size="20" font-weight="500" text-anchor="middle" fill="#181818">回报摘要</text>
-<path d="M426 742H611" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
-<text x="522" y="725" font-size="20" font-weight="500" text-anchor="middle" fill="#181818">推送镜像</text>
+<path d="M426 742H611" stroke="#181818" fill="none" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="522" y="725" font-size="20" font-weight="500" text-anchor="middle" fill="#181818">手动推送</text>
 <path d="M982 510H1167" stroke="#181818" fill="none" stroke-width="2.5" marker-end="url(#tip)"/>
 <text x="1079" y="490" font-size="20" font-weight="500" text-anchor="middle" fill="#181818">任务调度</text>
-<path d="M982 744H1080V568H1167" stroke="#181818" fill="none" stroke-width="2.5" stroke-dasharray="9 6" marker-end="url(#tip)"/>
-<text x="1077" y="765" font-size="20" font-weight="500" text-anchor="middle" fill="#181818">只读拉取</text>
+<path d="M982 744H1080V568H1167" stroke="#181818" fill="none" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="1077" y="765" font-size="20" font-weight="500" text-anchor="middle" fill="#181818">按摘要拉取</text>
 <path d="M1194 295v91" stroke="#181818" fill="none" stroke-width="3" />
 <text x="1212" y="321" font-size="23" font-weight="650" text-anchor="start" fill="#181818">按版本精确交付</text>
 <text x="1212" y="354" font-size="20" font-weight="400" text-anchor="start" fill="#181818">标签方便人读，摘要锁定内容。</text>
@@ -100,6 +100,6 @@
 <path d="M40 869H1560" stroke="#181818" fill="none" stroke-width="2" />
 <text x="41" y="913" font-size="24" font-weight="700" text-anchor="start" fill="#181818">权限边界</text>
 <text x="242" y="913" font-size="22" font-weight="400" text-anchor="start" fill="#181818">平台程序保管凭据。用户脚本只能交出文件，不能指定推送目的地，也不能操作宿主机 Docker。</text>
-<text x="41" y="964" font-size="24" font-weight="700" text-anchor="start" fill="#181818">失败处理</text>
+<text x="41" y="964" font-size="24" font-weight="700" text-anchor="start" fill="#181818">设计目标</text>
 <text x="242" y="964" font-size="22" font-weight="400" text-anchor="start" fill="#181818">构建、检查或推送失败就停止，线上版本不变。每次发布单独记录源码包摘要、镜像摘要和验证结果。</text>
 </g></svg>

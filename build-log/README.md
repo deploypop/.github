@@ -16,11 +16,15 @@ We also ran an offline npm build without third-party dependencies. The next ques
 
 ### Does a creator need a Git repository to deploy?
 
-We drew [a closer look at the build and image handoff](../architecture/README.md#003-1-build-sandbox-and-image-delivery). The proposed CLI uploads a snapshot from the project folder. Each app gets its own image repository inside one shared registry. Our next integration check is whether a worker without a cached image can pull the exact version built for that app.
+We drew [a closer look at the build and image handoff](../architecture/README.md#003-1-build-sandbox-and-image-delivery). The proposed CLI uploads a snapshot from the project folder. Each app gets its own image repository inside one shared registry.
 
 ### Can object storage hold our images?
 
-We compared saving a full archive for each release with keeping the registry API and storing layers and manifests in object storage. Archives can repeat the same base layers. A registry backed by object storage could free up local disk, though Docker would still cache images. We plan to change a few lines in a second release, measure the extra bytes stored and test a pull with an empty cache.
+We tested Zot with local disk and then with object storage. We manually pushed two versions of a small static site from the build host. Before each pull, we removed the test image from the runtime host. We then pulled by digest, started the site in gVisor and requested the page. We saw v1, then v2, then v1 again.
+
+A one-line page change took the bucket from 873,622 to 875,816 bytes. The releases shared a base layer, so keeping the second version added just 2,194 bytes in this example. A dependency change could add much more.
+
+We also restarted Zot with an empty local data directory, retrieved both versions from object storage and verified the checksum of a 32 MiB test file. We’re keeping local disk for now. Next we’ll test whether Dokploy can deploy a pinned digest and keep the previous version available if an update fails.
 
 ## 2026-12-22
 

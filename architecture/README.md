@@ -24,6 +24,6 @@ A solid dot marks a capability we have in place. A half-filled dot marks a contr
 
 ![A sandbox exports files. A trusted publisher packages an image. The runtime host pulls it by digest.](./003-1-delivery.en.png)
 
-This sketch expands the build and delivery steps in 003. In the proposed flow, a creator starts with a local project snapshot and skips Git setup. We plan to try one private registry on the existing control host, with a repository for each app’s web service. A new release adds a version to that repository.
+This sketch expands the build and delivery steps in 003. In the proposed flow, a creator starts with a local project snapshot and skips Git setup. We installed Zot on the control host as a shared private registry. The design gives each app’s web service its own repository. A new release adds a version to that repository.
 
-Build scripts run inside a sandbox. A separate platform process checks and packages the output. The runtime host pulls the image, keeping registry credentials out of the app. We have tested offline builds and Swarm scheduling separately. The image handoff still needs an end-to-end test.
+Build scripts run inside a sandbox. A separate platform process checks and packages the output. The runtime host pulls the image, keeping registry credentials out of the app. We manually pushed two test images, pulled each by digest and checked the update and rollback in gVisor. We still need to connect the build agent, automated packaging and digest-based deployment through Dokploy.
