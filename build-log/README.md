@@ -20,7 +20,15 @@ A private three-machine test took a static site, a Vite app and a Node.js servic
 
 Selecting v1 created a new release from its original image in 9.5 seconds, with no rebuild. In a separate test, the candidate passed its first three checks, then returned HTTP 503 on the regular route. The publisher restored the last verified version. Requests can still fail briefly during that switch.
 
-Next we want to check what happens after verification if the running process exits. This test had no public endpoint.
+This test had no public endpoint.
+
+### Runtime recovery and logs
+
+In a private three-machine test the same address recovered after a process crash, a worker reboot and a gateway restart. Requests failed briefly in each case. No new release was needed.
+
+Two process exits took about nine seconds each to recover. The worker came back with its cached image in about 23 seconds. The gateway restart took about one second. These are individual observations with one replica. We checked the release ID, image digest and page content after each outage.
+
+The CLI now shows the last check, fault and recovery time. Stale checks show up as unknown. Logs include recent output and errors for the verified version. Common credentials are masked, but applications should keep secrets out of logs. Next we want to test repeated failures and recovery without an image cache.
 
 ## 2026-12-23
 
