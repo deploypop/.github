@@ -130,6 +130,12 @@ In local tests, two sessions on the same invited account competed for the last s
 
 An update within the same category used no extra slot. Switching categories and restoring an older version both checked the target allowance. The CLI test reached the upload queue. Hosted rollout is pending. App counts do not cap bandwidth or spending.
 
+### Mobile headings in two languages
+
+At a simulated width of 320 pixels in Chrome, our first English headline took four lines and the Chinese one took two. We shortened the English copy and kept the font size unchanged.
+
+Both drafts then fit on two lines at all five widths we checked, from 320 to 1440 pixels. This was a local layout test. We still need to check the final typeface on real phones.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
