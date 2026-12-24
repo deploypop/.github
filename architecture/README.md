@@ -10,7 +10,7 @@
 
 Start at the top left to follow a creator publishing a project. Start at the bottom left to follow a visitor opening its URL. The gateway is a logical component. The control, build and runtime hosts are the three machines.
 
-A solid dot marks a capability we have in place. A half-filled dot marks a controlled experiment. An open dot marks pending work. Only the solid arrow has been tested between hosts as drawn. We still need to connect the CLI, build pipeline and public HTTPS endpoint.
+A solid dot marks a capability available in the invite-only pilot. A half-filled dot marks a tested prototype. An open dot marks pending work. The public publishing path works in the pilot. [App visibility](../build-log/README.md#public-and-private-apps) has only been tested locally. Private apps currently deny all visitors.
 
 ## 003 · Build and release
 

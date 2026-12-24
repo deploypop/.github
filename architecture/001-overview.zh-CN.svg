@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" lang="zh-CN" role="img" aria-labelledby="title desc">
-<title id="title">DeployPop · 系统架构 v0.1</title>
-<desc id="desc">创作者在本地预览项目。管理机已能通过 Swarm 调度运行机。独立构建和应用沙箱完成原型实验。上传、构建产物自动交付和访客 HTTPS 入口仍待接通。</desc>
+<title id="title">DeployPop · 系统架构 v0.3</title>
+<desc id="desc">受邀创作者在终端登录，确认上传后由平台构建并发布。客户端核对公网版本，访客通过 HTTPS 打开公开链接。私有访问控制仅在本地验证。</desc>
 <defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L12 6 0 12Z" fill="#161616"/></marker></defs>
 <rect width="1440" height="900" fill="white"/><g font-family="Arial, PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
 <text x="52" y="67" font-size="43" font-weight="700" text-anchor="start" fill="#161616">DeployPop</text>
 <path d="M302 32v42" fill="none" stroke="#161616" stroke-width="1.6" />
 <text x="330" y="65" font-size="34" font-weight="600" text-anchor="start" fill="#161616">系统架构</text>
-<text x="1388" y="61" font-size="21" font-weight="500" text-anchor="end" fill="#161616">v0.1    /    2026-12-23</text>
+<text x="1388" y="61" font-size="21" font-weight="500" text-anchor="end" fill="#161616">v0.3    /    2026-12-24</text>
 <path d="M52 94H1388" fill="none" stroke="#161616" stroke-width="2.2" />
 <circle cx="62" cy="131" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="84" y="139" font-size="21" font-weight="400" text-anchor="start" fill="#161616">已就绪</text>
@@ -23,19 +23,21 @@
 <text x="182" y="309" font-size="28" font-weight="700" text-anchor="middle" fill="#161616">创作者 · CLI</text>
 <circle cx="75" cy="347" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="97" y="355" font-size="23" font-weight="400" text-anchor="start" fill="#161616">本地项目预览</text>
-<circle cx="75" cy="391" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
+<circle cx="75" cy="391" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="97" y="399" font-size="23" font-weight="400" text-anchor="start" fill="#161616">登录与上传</text>
+<circle cx="75" cy="435" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
+<text x="97" y="443" font-size="23" font-weight="400" text-anchor="start" fill="#161616">npm 正式包</text>
 <g id="manager">
 <rect x="445" y="184" width="390" height="246" rx="12" fill="white" stroke="#161616" stroke-width="2.4"/>
 <g transform="translate(470 204) scale(1)" fill="none" stroke="#161616" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="34" height="13" rx="3"/><rect x="1" y="21" width="34" height="13" rx="3"/><path d="M8 9h2m6 0h11M8 27h2m6 0h11"/></g>
 <text x="523" y="233" font-size="28" font-weight="700" text-anchor="start" fill="#161616">管理机</text>
 <path d="M445 258h390" fill="none" stroke="#161616" stroke-width="1.6" />
 <circle cx="479" cy="294" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
-<text x="501" y="302" font-size="23" font-weight="400" text-anchor="start" fill="#161616">Dokploy 管理后台</text>
+<text x="501" y="302" font-size="23" font-weight="400" text-anchor="start" fill="#161616">邮箱邀请与登录</text>
 <circle cx="479" cy="341" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
-<text x="501" y="349" font-size="23" font-weight="400" text-anchor="start" fill="#161616">Dokploy 的 PostgreSQL</text>
-<circle cx="479" cy="388" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
-<text x="501" y="396" font-size="23" font-weight="400" text-anchor="start" fill="#161616">发布 API 与工作区授权</text>
+<text x="501" y="349" font-size="23" font-weight="400" text-anchor="start" fill="#161616">工作区授权与发布记录</text>
+<circle cx="479" cy="388" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
+<text x="501" y="396" font-size="23" font-weight="400" text-anchor="start" fill="#161616">发布器与版本验收</text>
 </g>
 <g id="build">
 <rect x="998" y="184" width="390" height="246" rx="12" fill="white" stroke="#161616" stroke-width="2.4"/>
@@ -44,40 +46,42 @@
 <path d="M998 258h390" fill="none" stroke="#161616" stroke-width="1.6" />
 <circle cx="1032" cy="294" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="1054" y="302" font-size="23" font-weight="400" text-anchor="start" fill="#161616">gVisor 构建沙箱</text>
-<circle cx="1032" cy="341" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
-<path d="M1032 333a8 8 0 0 0 0 16Z" fill="#161616"/>
+<circle cx="1032" cy="341" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="1054" y="349" font-size="23" font-weight="400" text-anchor="start" fill="#161616">离线 npm 构建</text>
-<circle cx="1032" cy="388" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
-<text x="1054" y="396" font-size="23" font-weight="400" text-anchor="start" fill="#161616">依赖下载与出网限制</text>
+<circle cx="1032" cy="388" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
+<text x="1054" y="396" font-size="23" font-weight="400" text-anchor="start" fill="#161616">受控依赖下载与镜像交付</text>
 </g>
-<path d="M309 306H438" fill="none" stroke="#161616" stroke-width="2.5" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<path d="M309 306H438" fill="none" stroke="#161616" stroke-width="2.5" marker-end="url(#arrow)"/>
 <text x="372" y="284" font-size="20" font-weight="500" text-anchor="middle" fill="#161616">项目包</text>
-<path d="M835 306H991" fill="none" stroke="#161616" stroke-width="2.5" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<path d="M835 306H991" fill="none" stroke="#161616" stroke-width="2.5" marker-end="url(#arrow)"/>
 <text x="916" y="284" font-size="20" font-weight="500" text-anchor="middle" fill="#161616">构建任务</text>
 <path d="M742 430V502H1078V569" fill="none" stroke="#161616" stroke-width="2.5" marker-end="url(#arrow)"/>
 <text x="910" y="484" font-size="20" font-weight="500" text-anchor="middle" fill="#161616">Swarm 调度</text>
-<path d="M1284 430V569" fill="none" stroke="#161616" stroke-width="2.5" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<path d="M1284 430V569" fill="none" stroke="#161616" stroke-width="2.5" marker-end="url(#arrow)"/>
 <text x="1203" y="508" font-size="20" font-weight="500" text-anchor="middle" fill="#161616">交付产物</text>
 <g transform="translate(127 590) scale(1)" fill="none" stroke="#161616" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="98" height="67" rx="6"/><path d="M4 19h98M15 11h1m8 0h1m8 0h1M19 34h33M19 46h22"/><path d="M64 36l34 16-15 4 10 17-8 5-10-18-9 12z" fill="white"/></g>
 <text x="182" y="710" font-size="28" font-weight="700" text-anchor="middle" fill="#161616">访客 · 浏览器</text>
 <text x="182" y="755" font-size="22" font-weight="400" text-anchor="middle" fill="#161616">打开应用链接</text>
+<circle cx="75" cy="794" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
+<text x="97" y="802" font-size="20" font-weight="400" text-anchor="start" fill="#161616">访客邮箱验证</text>
 <g id="gate">
 <rect x="445" y="576" width="390" height="246" rx="12" fill="white" stroke="#161616" stroke-width="2.4"/>
 <g transform="translate(470 596) scale(1)" fill="none" stroke="#161616" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="16"/><ellipse cx="18" cy="18" rx="7" ry="16"/><path d="M3 12h30M3 24h30"/></g>
 <text x="523" y="625" font-size="28" font-weight="700" text-anchor="start" fill="#161616">应用访问入口</text>
 <path d="M445 650h390" fill="none" stroke="#161616" stroke-width="1.6" />
-<circle cx="479" cy="686" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
-<text x="501" y="694" font-size="23" font-weight="400" text-anchor="start" fill="#161616">用户内容域名与 HTTPS</text>
+<circle cx="479" cy="686" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
+<text x="501" y="694" font-size="23" font-weight="400" text-anchor="start" fill="#161616">按应用域名转发 HTTPS</text>
 <circle cx="479" cy="733" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
-<text x="501" y="741" font-size="23" font-weight="400" text-anchor="start" fill="#161616">按域名转发请求</text>
+<path d="M479 725a8 8 0 0 0 0 16Z" fill="#161616"/>
+<text x="501" y="741" font-size="23" font-weight="400" text-anchor="start" fill="#161616">公开与私有访问控制</text>
 <circle cx="479" cy="780" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
 <path d="M479 772a8 8 0 0 0 0 16Z" fill="#161616"/>
 <text x="501" y="788" font-size="23" font-weight="400" text-anchor="start" fill="#161616">空闲休眠与请求唤醒</text>
 </g>
 <text x="809" y="624" font-size="18" font-weight="400" text-anchor="end" fill="#484848">逻辑组件</text>
-<path d="M310 699H438" fill="none" stroke="#161616" stroke-width="2.5" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<path d="M310 699H438" fill="none" stroke="#161616" stroke-width="2.5" marker-end="url(#arrow)"/>
 <text x="374" y="677" font-size="20" font-weight="500" text-anchor="middle" fill="#161616">HTTPS</text>
-<path d="M835 699H991" fill="none" stroke="#161616" stroke-width="2.5" stroke-dasharray="8 7" marker-end="url(#arrow)"/>
+<path d="M835 699H991" fill="none" stroke="#161616" stroke-width="2.5" marker-end="url(#arrow)"/>
 <text x="916" y="677" font-size="20" font-weight="500" text-anchor="middle" fill="#161616">应用请求</text>
 <g id="run">
 <rect x="998" y="576" width="390" height="246" rx="12" fill="white" stroke="#161616" stroke-width="2.4"/>
@@ -96,5 +100,5 @@
 <text x="1054" y="801" font-size="21" font-weight="400" text-anchor="start" fill="#161616">每个应用独立沙箱和网络</text>
 <path d="M52 849H1388" fill="none" stroke="#161616" stroke-width="1.7" />
 <text x="52" y="883" font-size="21" font-weight="700" text-anchor="start" fill="#161616">下一步</text>
-<text x="162" y="883" font-size="21" font-weight="400" text-anchor="start" fill="#161616">用同一个 Node.js 项目验证 HTTPS 首发、原址更新、构建失败后保留旧版。</text>
+<text x="162" y="883" font-size="21" font-weight="400" text-anchor="start" fill="#161616">私有应用已在本地验证拒绝访客。下一步接入访客邮箱验证码，再验证邀请、撤权和公网访问。</text>
 </g></svg>

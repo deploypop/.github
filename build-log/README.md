@@ -118,6 +118,12 @@ In 12 controlled rounds, median first loads took 443 ms direct, 537 ms with a se
 
 In a second test, Chrome opened the two public pages directly. Each route won five of ten first loads. We kept the original link and will check more networks before changing routing.
 
+### Public and private apps
+
+In local tests, switching an app to private blocked its home page, deep links, API and versioned files. Updating the app or rolling back to a release that was once public kept it private. Existing public apps kept their URLs.
+
+Private apps currently deny all visitors, including signed-in creators. A change at the gateway cannot recall files already cached or downloaded. Next we plan to test visitor sign-in by email, invitations and revocation before checking the full flow over public HTTPS.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
