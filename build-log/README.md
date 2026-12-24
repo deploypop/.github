@@ -166,9 +166,11 @@ The [server source](https://github.com/deploypop/server/commit/8ab00de3def0658f4
 
 ### Sharing a first web page
 
-We tested a local demo that shows how a photo walk invitation on a computer could reach a friend’s phone. It used sample files and a fictional address. Nothing was uploaded.
+We tested the English and Chinese versions of a local homepage prototype that walks you through publishing your first web page. It uses a fictional picnic invitation and never uploads files or sends messages.
 
-We checked the English and Chinese versions at five browser widths. Next we want to see whether someone who has never published a page can find the files made by their AI tool and tell when the page becomes public.
+An earlier photo walk demo was checked at five browser widths. We checked the new walkthrough on desktop and mobile layouts, including the public access prompt and the directions a friend can open. We also checked the contents of the downloadable sample.
+
+The prototype simulates sign-in and publishing. Live publishing still requires an invitation and a terminal. Next we want to see if a first-time creator can find the files their AI tool made and tell when the page becomes public.
 
 ## 2026-12-23
 
