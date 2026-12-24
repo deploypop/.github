@@ -30,6 +30,14 @@ Two process exits took about nine seconds each to recover. The worker came back 
 
 The CLI now shows the last check, fault and recovery time. Stale checks show up as unknown. Logs include recent output and errors for the verified version. Common credentials are masked, but applications should keep secrets out of logs. Next we want to test repeated failures and recovery without an image cache.
 
+### Database and file checks before deploy
+
+We tested local detection on 20 open source project directories. The CLI now flags database and file storage needs. Automatic database provisioning and volume mounts are still pending. Run `deploypop deploy` as usual to review the evidence before the existing upload prompt, or use `deploypop preview` for a local check.
+
+Twelve directories had explicit database settings or calls, four had multiple possibilities and four showed no database signals. We initially mistook databases probed by a monitoring app for its own storage. The CLI now lists those drivers separately and points to the SQLite file used by the app.
+
+We ran no project scripts and uploaded no source. With a simulated account, five directories reached confirmation, eleven stopped on possible credentials or connection details and four lacked a supported entry point. Examples can also trigger a warning. Next we want to test database binding and file retention across updates.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
