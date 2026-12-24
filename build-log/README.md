@@ -110,6 +110,14 @@ The first batch finished in 31 seconds. Three of four household probes reported 
 
 Next we’ll test full page loads and connection reuse before routing visitor traffic through the CDN.
 
+### Full page load times
+
+On one Hong Kong network exit, the garden loaded more slowly with a separate CDN hostname. Using a single CDN hostname gave no consistent advantage over direct access in Chrome.
+
+In 12 controlled rounds, median first loads took 443 ms direct, 537 ms with a separate asset hostname and 416 ms with one CDN hostname. The separate hostname needed another HTTPS connection. The HTML stayed uncached.
+
+In a second test, Chrome opened the two public pages directly. Each route won five of ten first loads. We kept the original link and will check more networks before changing routing.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
