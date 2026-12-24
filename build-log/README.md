@@ -102,6 +102,14 @@ We checked all 16 assets on each of three live releases. After the old container
 
 Only the garden has this feature enabled. Next we’ll test CDN prewarming for new and changed assets after a release passes verification.
 
+### Prewarming changed assets
+
+In a garden pilot, a separate worker automatically submitted 16 URLs on the first release, one after an image change, none for an identical redeploy and one on rollback. The worker ran locally with temporary access. The public link still goes directly to the origin.
+
+The first batch finished in 31 seconds. Three of four household probes reported a cache hit on their first request. For one small image, both Hong Kong probes saw lower median times than direct access. Results varied by network in Shenzhen. These were individual requests, not page loads.
+
+Next we’ll test full page loads and connection reuse before routing visitor traffic through the CDN.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
