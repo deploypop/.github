@@ -94,6 +94,14 @@ A separate browser test covered 14 images in ten sets of visits from one locatio
 
 A warm cache won seven of ten comparisons. One visit still took 419 ms with all 14 images cached, bringing the warm average to 133 ms versus 120 ms direct. Image bytes matched and dragging worked throughout. We kept direct delivery as the default. Full page loads on phones in both cities still need testing.
 
+### Versioned static assets
+
+In the garden pilot, replacing one image under the same filename left 15 other asset URLs unchanged. Rolling back restored the original image.
+
+We checked all 16 assets on each of three live releases. After the old container stopped, its image URL still returned the original bytes. After rollback, the page and all 16 assets matched the first release in the test. All 14 plants loaded in the browser and dragging still worked.
+
+Only the garden has this feature enabled. Next we’ll test CDN prewarming for new and changed assets after a release passes verification.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
