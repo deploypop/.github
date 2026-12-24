@@ -174,6 +174,12 @@ npm 首版已发布，macOS 空环境实测，受邀用户用一条命令部署�
 
 我们从 [v0.1.1 标签](https://github.com/deploypop/cli/tree/v0.1.1)下载源码，运行 `npm pack`，与 [deploypop@0.1.1](https://www.npmjs.com/package/deploypop/v/0.1.1) 比对。[服务端源码](https://github.com/deploypop/server/commit/8ab00de3def0658f4fc73b1f8427c8e186468b8f)已包含应用名额、静态资源版本管理和可选的 CDN 预热功能。CDN 试点仍保持关闭。下次发布 CLI 时计划再次核对安装包。
 
+### 第一次把网页发给朋友
+
+本地演示模拟了把电脑上的摄影邀请页发给朋友、在手机上打开的过程，没有上传文件。
+
+我们用虚构网址，在五种浏览器宽度下检查了中英文页面。下一步想请没发布过网页的人试试，看他们能否找到 AI 生成的文件，知道哪一步会把网页公开。
+
 ## 2026-12-23
 
 ### 多个应用能共享一台运行机吗？

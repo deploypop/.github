@@ -164,6 +164,12 @@ We downloaded the source from the [v0.1.1 tag](https://github.com/deploypop/cli/
 
 The [server source](https://github.com/deploypop/server/commit/8ab00de3def0658f4fc73b1f8427c8e186468b8f) now includes app limits, static asset versioning and the optional CDN prewarmer. The CDN pilot remains off. We plan to repeat the package check for the next CLI release.
 
+### Sharing a first web page
+
+We tested a local demo that shows how a photo walk invitation on a computer could reach a friend’s phone. It used sample files and a fictional address. Nothing was uploaded.
+
+We checked the English and Chinese versions at five browser widths. Next we want to see whether someone who has never published a page can find the files made by their AI tool and tell when the page becomes public.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
