@@ -128,7 +128,9 @@ We set aside the local prototype that kept apps private through updates and roll
 
 In local tests, two sessions on the same invited account competed for the last slot. Only one succeeded. Static sites and Vite builds share one allowance. Node.js apps share another, with or without a database.
 
-An update within the same category used no extra slot. Switching categories and restoring an older version both checked the target allowance. The CLI test reached the upload queue. Hosted rollout is pending. App counts do not cap bandwidth or spending.
+An update within the same category used no extra slot. Switching categories and restoring an older version both checked the target allowance.
+
+The hosted service now allows ten static or Vite apps and one Node.js app per invited account. With an empty npm cache, we ran `npx deploypop deploy` with CLI 0.1.1 and verified the usage shown for an invited account. We stopped before uploading. We tested over-limit requests in isolation. An existing public link still served the same page, and all 16 versioned assets matched their digests. App counts do not cap bandwidth or spending.
 
 ### Mobile headings in two languages
 
