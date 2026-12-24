@@ -46,6 +46,14 @@ For a Node.js app with a single recognized SQLite file under `data/`, `deploypop
 
 A candidate returning HTTP 503 failed verification. The previous version recovered. Rolling the code back to the first image still showed all four records and four attachments. A rollback cannot undo database writes. This test covered one local volume, with no import or automatic backup. Next we want to test restoring that data on another host.
 
+### Automatic MySQL and PostgreSQL setup
+
+On one private host, we deployed two open source Node.js APIs. Both kept their records through an update at the same address and separate rebuilds of the app and database containers. Requests failed briefly during rebuilds.
+
+The existing deploy command now offers an empty database when it recognizes the engine and connection variables in code. Each service gets a separate database instance, volume, internal network and application login. The app creates its own tables. We checked the results through the APIs and directly in the databases. A second copy of each app started empty. When we stopped a database instance, the next deployment failed without replacing the binding.
+
+One project expected a separate table name setting and created a table named undefined when it was missing. Connection settings alone cannot cover every application option. Next we want to surface these gaps and test recovery from backups. Importing existing data and storing application uploads are outside this path.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
