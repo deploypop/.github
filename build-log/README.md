@@ -2,7 +2,9 @@
 
 [简体中文](./README.zh-CN.md) · [Architecture](../architecture/README.md)
 
-We're building a CLI to publish an existing web app from its project folder. These notes cover what we tried, what we learned and what we want to test next.
+[Try the CLI](https://github.com/deploypop/cli#quickstart) · [Go server](https://github.com/deploypop/server)
+
+These notes record tests and limitations at the time of each experiment. For the current release flow, see the [architecture walkthrough](../architecture/003-release.en.md).
 
 ## 2026-12-24
 
@@ -145,6 +147,14 @@ Our bilingual homepage draft now plays an 18-second deployment demo. We tested p
 The first draft switched between two views of a garden. The new one shows the terminal and a sample website together. The cover changes from sunset to night while the public URL stays the same. The three chapters cover publishing, sharing and updating.
 
 We checked 11 viewport widths between 320 and 1440 pixels. The demo never uploads files. The invitation form is a local preview and sends no requests. The homepage is still offline. Next we’ll test on real phones.
+
+### First run from the README
+
+We tested the [quickstart](https://github.com/deploypop/cli#quickstart) with an empty npm cache. The CLI installed version 0.1.1 and listed a single HTML file without signing in, building or uploading the project.
+
+The local Go API passed both health checks. Its default setup stops at the build queue. We updated [diagram 003](../architecture/003-release.en.md) to show how the hosted service verifies the original URL. This documentation check did not publish a new app.
+
+Next we want to see how first-time users tell a successful preview from a live deployment.
 
 ## 2026-12-23
 

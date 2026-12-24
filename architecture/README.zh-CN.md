@@ -1,29 +1,26 @@
 # DeployPop 架构图
 
-[English](./README.md) · [开发日志](../build-log/README.zh-CN.md)
+[English](README.md) · [CLI 上手指南](https://github.com/deploypop/cli/blob/main/docs/README.zh-CN.md) · [Go 服务端](https://github.com/deploypop/server/blob/main/README.zh-CN.md) · [开发日志](../build-log/README.zh-CN.md)
 
 ## 001 · 系统总图
 
-[SVG](./001-overview.zh-CN.svg) · [PNG](./001-overview.zh-CN.png) · [003 · 跟着一次发布走完流程](./003-release.zh-CN.md)
+从左上角看创作者如何通过 CLI 发布，从左下角看访客如何打开链接。访客请求经网关到达应用，不经过构建机。
 
-![创作者通过管理机、构建机和运行机发布项目，访客通过应用入口访问。](./001-overview.zh-CN.png)
+[SVG](001-overview.zh-CN.svg) · [PNG](001-overview.zh-CN.png) · [资源模型](https://github.com/deploypop/server/blob/main/docs/architecture.md)
 
-从左上角看创作者如何发布，从左下角看访客如何打开链接。图中的三台服务器分别负责管理、构建和运行。应用访问入口是一个逻辑组件。
+![管理机、构建机和运行机分别在发布和访问时做什么。](001-overview.zh-CN.png)
 
-实心圆代表受控内测中已接通的能力，半实心圆代表原型实测，空心圆代表待接通。公开应用的发布与访问已在内测跑通。[公开与私有设置](../build-log/README.zh-CN.md#公开与私有应用)仅在本地验证。首版只支持公开应用，访客免登录。
+- **内测已接通**　受邀创作者可以发布应用，原址更新。所有应用公开访问，访客无需登录。
+- **仅原型验证**　[休眠与唤醒](../build-log/README.zh-CN.md#访问一个已休眠的应用会怎样)和[私有访问](../build-log/README.zh-CN.md#公开与私有应用)尚未接入托管首版。
 
 ## 003 · 应用构建与发布
 
-[阅读分步骤讲解与源码依据](./003-release.zh-CN.md) · [SVG](./003-release.zh-CN.svg) · [PNG](./003-release.zh-CN.png)
+[跟着一次改动，从项目目录走到原网址](003-release.zh-CN.md) · [SVG](003-release.zh-CN.svg) · [PNG](003-release.zh-CN.png)
 
-![从本地项目到已验证网址的发布流程草图。](./003-release.zh-CN.png)
+![发布器先检查候选版本和原网址，CLI 再从公网核对本次版本。](003-release.zh-CN.png)
 
 ## 003-1 构建沙箱与镜像交付
 
-[SVG](./003-1-delivery.zh-CN.svg) · [PNG](./003-1-delivery.zh-CN.png)
+[历史草图 SVG](003-1-delivery.zh-CN.svg) · [PNG](003-1-delivery.zh-CN.png) · [早期方案](https://github.com/deploypop/.github/blob/fec70e7bcc068ffdc6c660fa75eed92c8aa190e9/architecture/003-release.zh-CN.md)
 
-![构建沙箱输出文件，平台发布程序推送镜像，运行节点按摘要拉取。](./003-1-delivery.zh-CN.png)
-
-这是 003 中构建与交付环节的设计草图。按这套设计，创作者从本地目录上传项目快照，无需先建 Git 仓库。我们已在现有管理机上架设共享私有镜像仓库 Zot，每个应用的 Web 服务各有自己的仓库路径。重复发布同一个应用只增加版本。
-
-构建脚本在沙箱内运行。单独的平台程序检查输出文件并封装镜像。运行节点负责拉取，用户应用无需持有仓库凭据。我们已手动推送两个测试版本，运行机按摘要拉取并在 gVisor 中验证了更新和回退。Build Agent、自动封装及 Dokploy 按摘要发布仍待联调。
+早期方案曾考虑由 Dokploy 更新应用。当前由[发布器](https://github.com/deploypop/server/blob/main/docs/publisher.md)直接通过 Swarm 调度候选版本。实际流程见上方 003。

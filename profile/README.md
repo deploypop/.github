@@ -1,21 +1,17 @@
 # DeployPop
 
-English · [简体中文](#简体中文)
+Publish a web app from its folder. Share the HTTPS link once and keep it when you update the app.
 
-We're building a CLI to deploy web apps you create with AI.
+在项目目录里发布 Web 应用，拿到一个可以分享的 HTTPS 链接。改完代码再发布，网址不变。
 
-The idea is simple. Open your project folder, run a command, and get a link you can share. When you make changes, deploy again to the same URL.
+**[Get started](https://github.com/deploypop/cli#quickstart) · [中文上手指南](https://github.com/deploypop/cli/blob/main/docs/README.zh-CN.md)**
 
-We're still working on it. Our first project will be deploying our own website.
+```sh
+npx deploypop deploy
+```
 
-[Build log](https://github.com/deploypop/.github/blob/main/build-log/README.md) · [Architecture](https://github.com/deploypop/.github/blob/main/architecture/README.md) · [YouTube](https://www.youtube.com/@deploypop)
+Publishing is invite-only. **All hosted apps are public.** Anyone can preview files locally with `npx deploypop preview`.
 
-## 简体中文
+发布需要邮箱邀请，**所有托管应用均公开访问**。未获邀也能用 `npx deploypop preview` 在本机查看上传清单。
 
-我们正在开发一个命令行工具，用来部署你用 AI 做出来的 Web 应用。
-
-我们希望你在项目目录里运行一条命令，就能拿到一个可以分享的网址。以后改了代码，重新部署，网址依然不变。
-
-产品还在开发中，我们打算先用它部署自己的官网。
-
-[开发日志](https://github.com/deploypop/.github/blob/main/build-log/README.zh-CN.md) · [架构图](https://github.com/deploypop/.github/blob/main/architecture/README.zh-CN.md) · [YouTube](https://www.youtube.com/@deploypop)
+[CLI](https://github.com/deploypop/cli) · [Go server](https://github.com/deploypop/server) · [Architecture](https://github.com/deploypop/.github/tree/main/architecture) · [Build log](https://github.com/deploypop/.github/tree/main/build-log) · [YouTube](https://www.youtube.com/@deploypop)

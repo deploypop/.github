@@ -1,29 +1,26 @@
 # DeployPop architecture
 
-[简体中文](./README.zh-CN.md) · [Build log](../build-log/README.md)
+[简体中文](README.zh-CN.md) · [CLI quickstart](https://github.com/deploypop/cli#quickstart) · [Go server](https://github.com/deploypop/server) · [Build log](../build-log/README.md)
 
 ## 001 · System overview
 
-[SVG](./001-overview.en.svg) · [PNG](./001-overview.en.png) · [003 · Follow a release](./003-release.en.md)
+Creators publish through the CLI. Visitors open the app directly through the gateway. The build host stays out of the visitor’s request path.
 
-![The CLI publishes through a control host and an isolated build host. Visitors reach the app through a gateway.](./001-overview.en.png)
+[SVG](001-overview.en.svg) · [PNG](001-overview.en.png) · [Resource model](https://github.com/deploypop/server/blob/main/docs/architecture.md)
 
-Start at the top left to follow a creator publishing a project. Start at the bottom left to follow a visitor opening its URL. The gateway is a logical component. The control, build and runtime hosts are the three machines.
+![The control, build and runtime hosts serve two paths, publishing and visiting.](001-overview.en.png)
 
-A solid dot marks a capability available in the invite-only pilot. A half-filled dot marks a tested prototype. An open dot marks pending work. The public publishing path works in the pilot. [App visibility](../build-log/README.md#public-and-private-apps) has only been tested locally. All apps in the first release are public. Visitors need no account.
+- **Available in the beta** — invited creators can publish and update a public URL. Visitors need no account.
+- **Prototype only** — [sleep and wake](../build-log/README.md#what-happens-when-someone-visits-a-sleeping-app) and [private access](../build-log/README.md#public-and-private-apps) are outside the hosted release.
 
 ## 003 · Build and release
 
-[Read the walkthrough and implementation references](./003-release.en.md) · [SVG](./003-release.en.svg) · [PNG](./003-release.en.png)
+[Follow a change from the project folder to the live URL](003-release.en.md) · [SVG](003-release.en.svg) · [PNG](003-release.en.png)
 
-![Proposed release sequence from a project folder to a verified URL.](./003-release.en.png)
+![The CLI verifies the public URL after the publisher checks the candidate and the live route.](003-release.en.png)
 
 ## 003-1 Build sandbox and image delivery
 
-[SVG](./003-1-delivery.en.svg) · [PNG](./003-1-delivery.en.png)
+[Original sketch (SVG)](003-1-delivery.en.svg) · [PNG](003-1-delivery.en.png) · [Early proposal](https://github.com/deploypop/.github/blob/fec70e7bcc068ffdc6c660fa75eed92c8aa190e9/architecture/003-release.en.md)
 
-![A sandbox exports files. A trusted publisher packages an image. The runtime host pulls it by digest.](./003-1-delivery.en.png)
-
-This sketch expands the build and delivery steps in 003. In the proposed flow, a creator starts with a local project snapshot and skips Git setup. We installed Zot on the control host as a shared private registry. The design gives each app’s web service its own repository. A new release adds a version to that repository.
-
-Build scripts run inside a sandbox. A separate platform process checks and packages the output. The runtime host pulls the image, keeping registry credentials out of the app. We manually pushed two test images, pulled each by digest and checked the update and rollback in gVisor. We still need to connect the build agent, automated packaging and digest-based deployment through Dokploy.
+This earlier design explored Dokploy. The current [Publisher](https://github.com/deploypop/server/blob/main/docs/publisher.md) schedules a candidate directly through Swarm. See 003 above for the current flow.
