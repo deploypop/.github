@@ -32,11 +32,19 @@ The CLI now shows the last check, fault and recovery time. Stale checks show up 
 
 ### Database and file checks before deploy
 
-We tested local detection on 20 open source project directories. The CLI now flags database and file storage needs. Automatic database provisioning and volume mounts are still pending. Run `deploypop deploy` as usual to review the evidence before the existing upload prompt, or use `deploypop preview` for a local check.
+We tested local detection on 20 open source project directories. The CLI now flags database and file storage needs. This first check ran before automatic storage was available. Run `deploypop deploy` as usual to review the evidence before the existing upload prompt, or use `deploypop preview` for a local check.
 
 Twelve directories had explicit database settings or calls, four had multiple possibilities and four showed no database signals. We initially mistook databases probed by a monitoring app for its own storage. The CLI now lists those drivers separately and points to the SQLite file used by the app.
 
 We ran no project scripts and uploaded no source. With a simulated account, five directories reached confirmation, eleven stopped on possible credentials or connection details and four lacked a supported entry point. Examples can also trigger a warning. Next we want to test database binding and file retention across updates.
+
+### SQLite and attachment retention
+
+In a single-host test, Tendril kept its SQLite records and attachments through an update at the same address and a forced container rebuild. Both interrupted requests briefly, for about 4.5 and 6.2 seconds respectively.
+
+For a Node.js app with a single recognized SQLite file under `data/`, `deploypop deploy` now includes storage in the upload confirmation. The platform creates an empty database and mounts the same volume on each release. The app creates its tables. We checked the records, downloaded each attachment, compared the bytes and wrote more data after each change.
+
+A candidate returning HTTP 503 failed verification. The previous version recovered. Rolling the code back to the first image still showed all four records and four attachments. A rollback cannot undo database writes. This test covered one local volume, with no import or automatic backup. Next we want to test restoring that data on another host.
 
 ## 2026-12-23
 
