@@ -62,6 +62,12 @@ The first PostgreSQL comparison stopped deployment because equivalent timestamps
 
 The CLI asks before exporting or uploading. This path requires paused writes and a fresh target. Remote sources, merging and large imports still need work.
 
+### Sharing a verified HTTPS link
+
+In an invite-only pilot we deployed Microsoft's open-source Virtual Terrarium with one CLI command and updated it at the same public URL. The CLI checked the served release and image digest over HTTPS before showing the link. A deliberately broken build left the previous version available.
+
+An upload timed out and the first browser check stalled on images. We optimized this example's assets and verified all 14 plants and drag interactions in desktop and mobile Chrome layouts. Two hosts independently matched all 18 deployed files. The pilot still uses an operator-assisted login and a source checkout. Next we need email delivery, CLI distribution and better handling of slow connections.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
