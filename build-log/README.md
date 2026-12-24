@@ -168,13 +168,11 @@ The [server source](https://github.com/deploypop/server/commit/8ab00de3def0658f4
 
 ### Sharing a first web page
 
-The local homepage prototype now plays a silent demo in English or Chinese. It shows a creator asking an AI assistant how to share a picnic invitation, running the command, verifying an email address and confirming public access. A friend then opens the link on a phone.
+We published a fictional picnic invitation with a signed-in beta account. A signed-out visitor opened the public link from a local test inbox and checked the directions in Chinese and English. The downloaded HTML and image matched the source files byte for byte.
 
-We tested pause, replay, step selection and switching languages mid-demo. The AI exchange is simulated. No files were uploaded and no messages were sent.
+The local homepage now includes a 37-second recording with a redacted terminal view, shortened waits and bilingual captions. We tested playback and chapter navigation. The recording skips first sign-in and uses a separate browser session on the same device.
 
-An earlier photo walk demo was checked at five browser widths. We checked the new walkthrough on desktop and mobile layouts, including the public access prompt and the directions a friend can open. We also checked the contents of the downloadable sample.
-
-The prototype simulates sign-in and publishing. Live publishing still requires an invitation and a terminal. Next we want to see if a first-time creator can find the files their AI tool made and tell when the page becomes public.
+We also checked the earlier photo walk demo at five widths and verified the downloadable sample. The autoplay walkthrough still simulates the AI exchange, sign-in and sharing. We tested pause, replay and switching languages. Next we want to watch a first-time creator locate their own files and open the result on another device.
 
 ## 2026-12-23
 
