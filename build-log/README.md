@@ -120,9 +120,9 @@ In a second test, Chrome opened the two public pages directly. Each route won fi
 
 ### Public and private apps
 
-In local tests, switching an app to private blocked its home page, deep links, API and versioned files. Updating the app or rolling back to a release that was once public kept it private. Existing public apps kept their URLs.
+The first release supports public apps only. Publishing still requires an invitation. We checked that visitors could open the existing demo link without signing in.
 
-Private apps currently deny all visitors, including signed-in creators. A change at the gateway cannot recall files already cached or downloaded. Next we plan to test visitor sign-in by email, invitations and revocation before checking the full flow over public HTTPS.
+We set aside the local prototype that kept apps private through updates and rollbacks. Changing access cannot recall files already cached or downloaded. Visitor verification, invitations and revocation are on hold.
 
 ## 2026-12-23
 
