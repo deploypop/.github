@@ -156,6 +156,8 @@ We tested the [quickstart](https://github.com/deploypop/cli#quickstart) with an 
 
 The local Go API passed both health checks. Its default setup stops at the build queue. We updated [diagram 003](../architecture/003-release.en.md) to show how the hosted service verifies the original URL. This documentation check did not publish a new app.
 
+The [English](https://github.com/deploypop/cli#whats-new) and [Chinese](https://github.com/deploypop/cli/blob/main/docs/README.zh-CN.md#功能更新) READMEs now explain how to check site limits and when to retry a publish. We checked the light header at desktop width and the dark header at mobile width on GitHub while signed out.
+
 Next we want to see how first-time users tell a successful preview from a live deployment.
 
 ### Rebuilding CLI 0.1.1 from the Git tag

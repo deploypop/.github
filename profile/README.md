@@ -1,17 +1,14 @@
-# DeployPop
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/org-dark.png">
+  <img alt="DeployPop — publish a page from your computer so others can open it on their phones" src="./assets/org-light.png" width="100%">
+</picture>
 
-Publish a web app from its folder. Share the HTTPS link once and keep it when you update the app.
+**DeployPop** puts your web page online so others can open it on their phones. You don’t need to configure a server or a domain.<br>
+[Publish your first page →](https://github.com/deploypop/cli#quickstart) · [What’s new](https://github.com/deploypop/cli#whats-new)
 
-在项目目录里发布 Web 应用，拿到一个可以分享的 HTTPS 链接。改完代码再发布，网址不变。
+用 **DeployPop** 把电脑上的网页发到网上，别人用手机就能打开。无需配置服务器或域名。<br>
+[第一次发布网页 →](https://github.com/deploypop/cli/blob/main/docs/README.zh-CN.md#第一次发布) · [功能更新](https://github.com/deploypop/cli/blob/main/docs/README.zh-CN.md#功能更新)
 
-**[Get started](https://github.com/deploypop/cli#quickstart) · [中文上手指南](https://github.com/deploypop/cli/blob/main/docs/README.zh-CN.md)**
+---
 
-```sh
-npx deploypop deploy
-```
-
-Publishing is invite-only. **All hosted apps are public.** Anyone can preview files locally with `npx deploypop preview`.
-
-发布需要邮箱邀请，**所有托管应用均公开访问**。未获邀也能用 `npx deploypop preview` 在本机查看上传清单。
-
-[CLI](https://github.com/deploypop/cli) · [Go server](https://github.com/deploypop/server) · [Architecture](https://github.com/deploypop/.github/tree/main/architecture) · [Build log](https://github.com/deploypop/.github/tree/main/build-log) · [YouTube](https://www.youtube.com/@deploypop)
+[CLI](https://github.com/deploypop/cli) · [Server](https://github.com/deploypop/server) · [Build log / 开发日志](https://github.com/deploypop/.github/tree/main/build-log)

@@ -166,6 +166,8 @@ npm 首版已发布，macOS 空环境实测，受邀用户用一条命令部署�
 
 示例只有一个 HTML 文件。Go 服务端的两项本机健康检查均通过，默认开发环境只到构建排队。我们也更新了[图 003](../architecture/003-release.zh-CN.md)，说明托管服务怎样核对原网址。这次文档验证没有发布新应用。
 
+[中文 README](https://github.com/deploypop/cli/blob/main/docs/README.zh-CN.md#功能更新) 和[英文 README](https://github.com/deploypop/cli#whats-new) 新增了功能更新列表，说明怎样查看已用名额，以及遇到哪些提示时可以稍后再试。我们在 GitHub 访客页面检查了桌面浅色和手机尺寸的深色页头。
+
 下一步想观察首次试用者能否分清本地预览和发布成功。
 
 ### 从 Git 标签重新打包 CLI 0.1.1
