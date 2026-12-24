@@ -168,7 +168,9 @@ The [server source](https://github.com/deploypop/server/commit/8ab00de3def0658f4
 
 ### Sharing a first web page
 
-We tested the English and Chinese versions of a local homepage prototype that walks you through publishing your first web page. It uses a fictional picnic invitation and never uploads files or sends messages.
+The local homepage prototype now plays a silent demo in English or Chinese. It shows a creator asking an AI assistant how to share a picnic invitation, running the command, verifying an email address and confirming public access. A friend then opens the link on a phone.
+
+We tested pause, replay, step selection and switching languages mid-demo. The AI exchange is simulated. No files were uploaded and no messages were sent.
 
 An earlier photo walk demo was checked at five browser widths. We checked the new walkthrough on desktop and mobile layouts, including the public access prompt and the directions a friend can open. We also checked the contents of the downloadable sample.
 
