@@ -168,11 +168,11 @@ The [server source](https://github.com/deploypop/server/commit/8ab00de3def0658f4
 
 ### Sharing a first web page
 
-We published a fictional picnic invitation with a signed-in beta account. A signed-out visitor opened the public link from a local test inbox and checked the directions in Chinese and English. The downloaded HTML and image matched the source files byte for byte.
+In a preconfigured Codex project, one request and one approval republished our picnic page. Codex returned a dedicated, readable URL.
 
-The local homepage now includes a 37-second recording with a redacted terminal view, shortened waits and bilingual captions. We tested playback and chapter navigation. The recording skips first sign-in and uses a separate browser session on the same device.
+We used a signed-in beta account and a project-specific publishing script. A signed-out visitor opened the link from a local test inbox and viewed the meeting point. The page and image matched our local files. We had also checked the directions in both languages on the first release.
 
-We also checked the earlier photo walk demo at five widths and verified the downloadable sample. The autoplay walkthrough still simulates the AI exchange, sign-in and sharing. We tested pause, replay and switching languages. Next we want to watch a first-time creator locate their own files and open the result on another device.
+The local homepage now pairs an illustrated walkthrough with a 26-second edit of the Codex conversation and visitor session. The recording uses close-ups, bilingual captions and shortened waits. It covers neither initial setup nor self-service URL naming. Next we want to watch a first-time creator publish their own page and share it across devices.
 
 ## 2026-12-23
 
