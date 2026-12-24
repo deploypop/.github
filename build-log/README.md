@@ -156,6 +156,12 @@ The local Go API passed both health checks. Its default setup stops at the build
 
 Next we want to see how first-time users tell a successful preview from a live deployment.
 
+### Rebuilding CLI 0.1.1 from the Git tag
+
+We downloaded the source from the [v0.1.1 tag](https://github.com/deploypop/cli/tree/v0.1.1) and ran `npm pack`. The archive matched the SHA-512 integrity value for [deploypop@0.1.1](https://www.npmjs.com/package/deploypop/v/0.1.1) on npm.
+
+The [server source](https://github.com/deploypop/server/commit/8ab00de3def0658f4fc73b1f8427c8e186468b8f) now includes app limits, static asset versioning and the optional CDN prewarmer. The CDN pilot remains off. We plan to repeat the package check for the next CLI release.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?

@@ -166,6 +166,12 @@ npm 首版已发布，macOS 空环境实测，受邀用户用一条命令部署�
 
 下一步想观察首次试用者能否分清本地预览和发布成功。
 
+### 从 Git 标签重新打包 CLI 0.1.1
+
+实测从 GitHub 的 v0.1.1 标签下载源码重新打包，所得文件与 npm 正式包的 SHA-512 一致。
+
+我们从 [v0.1.1 标签](https://github.com/deploypop/cli/tree/v0.1.1)下载源码，运行 `npm pack`，与 [deploypop@0.1.1](https://www.npmjs.com/package/deploypop/v/0.1.1) 比对。[服务端源码](https://github.com/deploypop/server/commit/8ab00de3def0658f4fc73b1f8427c8e186468b8f)已包含应用名额、静态资源版本管理和可选的 CDN 预热功能。CDN 试点仍保持关闭。下次发布 CLI 时计划再次核对安装包。
+
 ## 2026-12-23
 
 ### 多个应用能共享一台运行机吗？
