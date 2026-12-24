@@ -68,6 +68,12 @@ In an invite-only pilot we deployed Microsoft's open-source Virtual Terrarium wi
 
 An upload timed out and the first browser check stalled on images. We optimized this example's assets and verified all 14 plants and drag interactions in desktop and mobile Chrome layouts. Two hosts independently matched all 18 deployed files. The pilot still uses an operator-assisted login and a source checkout. Next we need email delivery, CLI distribution and better handling of slow connections.
 
+### Email sign-in during deployment
+
+An invited creator ran the deploy command, received a sign-in code in a real Gmail inbox and continued to a public HTTPS link. The next release reused the session and the URL. Both deployments together used one email. An uninvited address triggered no delivery.
+
+Operators grant access by email address. The platform reserves a send before contacting the provider and stops at a cumulative limit. In isolated tests, revocation blocked existing sessions and outstanding codes, even after access was granted again. This was one inbox. Other mail providers and CLI distribution are next.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
