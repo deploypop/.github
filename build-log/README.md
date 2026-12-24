@@ -54,6 +54,14 @@ The existing deploy command now offers an empty database when it recognizes the 
 
 One project expected a separate table name setting and created a table named undefined when it was missing. Connection settings alone cannot cover every application option. Next we want to surface these gaps and test recovery from backups. Importing existing data and storing application uploads are outside this path.
 
+### Moving existing data on first deploy
+
+In a private single-host test, three open-source Node apps imported SQLite, MySQL and PostgreSQL data. All nine linked attachments matched their original bytes after an update, container recreation and a code rollback. New writes on the destination survived too.
+
+The first PostgreSQL comparison stopped deployment because equivalent timestamps used different offsets. We now export in UTC. We kept the failed target isolated and verified a fresh import. The fixtures used synthetic data. One blog needed a root route and another needed a production configuration.
+
+The CLI asks before exporting or uploading. This path requires paused writes and a fresh target. Remote sources, merging and large imports still need work.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
