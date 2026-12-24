@@ -138,6 +138,12 @@ At a simulated width of 320 pixels in Chrome, our first English headline took fo
 
 Both drafts then fit on two lines at all five widths we checked, from 320 to 1440 pixels. This was a local layout test. We still need to check the final typeface on real phones.
 
+### Same link demo
+
+We tested an interactive homepage draft offline in Chrome at 11 viewport widths from 320 to 1440 pixels. Switching languages kept the selected version of the sample app and any open FAQ answers.
+
+The demo changes the garden and keeps its example address in place. It runs locally without uploading files or publishing an app. The homepage is still a draft. Next we’ll check it on real phones.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
