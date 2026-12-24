@@ -140,9 +140,11 @@ Both drafts then fit on two lines at all five widths we checked, from 320 to 144
 
 ### Same link demo
 
-We tested an interactive homepage draft offline in Chrome at 11 viewport widths from 320 to 1440 pixels. Switching languages kept the selected version of the sample app and any open FAQ answers.
+Our bilingual homepage draft now plays an 18-second deployment demo. We tested pause, replay and chapter navigation offline in Chrome.
 
-The demo changes the garden and keeps its example address in place. It runs locally without uploading files or publishing an app. The homepage is still a draft. Next we’ll check it on real phones.
+The first draft switched between two views of a garden. The new one shows the terminal and a sample website together. The cover changes from sunset to night while the public URL stays the same. The three chapters cover publishing, sharing and updating.
+
+We checked 11 viewport widths between 320 and 1440 pixels. The demo never uploads files. The invitation form is a local preview and sends no requests. The homepage is still offline. Next we’ll test on real phones.
 
 ## 2026-12-23
 
