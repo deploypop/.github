@@ -27,6 +27,9 @@
 <text x="97" y="399" font-size="21" font-weight="400" text-anchor="start" fill="#161616">Sign in and upload</text>
 <circle cx="75" cy="435" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="97" y="443" font-size="21" font-weight="400" text-anchor="start" fill="#161616">Public npm package</text>
+<circle cx="75" cy="479" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
+<path d="M75 471a8 8 0 0 0 0 16Z" fill="#161616"/>
+<text x="97" y="487" font-size="20" font-weight="400" text-anchor="start" fill="#161616">Invited account limits</text>
 <g id="manager">
 <rect x="445" y="184" width="390" height="246" rx="12" fill="white" stroke="#161616" stroke-width="2.4"/>
 <g transform="translate(470 204) scale(1)" fill="none" stroke="#161616" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="34" height="13" rx="3"/><rect x="1" y="21" width="34" height="13" rx="3"/><path d="M8 9h2m6 0h11M8 27h2m6 0h11"/></g>

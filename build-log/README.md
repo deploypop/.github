@@ -124,6 +124,12 @@ The first release supports public apps only. Publishing still requires an invita
 
 We set aside the local prototype that kept apps private through updates and rollbacks. Changing access cannot recall files already cached or downloaded. Visitor verification, invitations and revocation are on hold.
 
+### App limits across devices
+
+In local tests, two sessions on the same invited account competed for the last slot. Only one succeeded. Static sites and Vite builds share one allowance. Node.js apps share another, with or without a database.
+
+An update within the same category used no extra slot. Switching categories and restoring an older version both checked the target allowance. The CLI test reached the upload queue. Hosted rollout is pending. App counts do not cap bandwidth or spending.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
