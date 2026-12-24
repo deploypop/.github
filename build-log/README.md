@@ -142,11 +142,13 @@ Both drafts then fit on two lines at all five widths we checked, from 320 to 144
 
 ### Same link demo
 
-Our bilingual homepage draft now plays an 18-second deployment demo. We tested pause, replay and chapter navigation offline in Chrome.
+We tested three bilingual homepage prototypes locally. Visitors can open a sample page, change an event time or drag a divider to compare two versions. The sample URLs are fictional.
 
-The first draft switched between two views of a garden. The new one shows the terminal and a sample website together. The cover changes from sunset to night while the public URL stays the same. The three chapters cover publishing, sharing and updating.
+In the earlier 18-second demo, we tested pause, replay and chapter navigation offline in Chrome.
 
-We checked 11 viewport widths between 320 and 1440 pixels. The demo never uploads files. The invitation form is a local preview and sends no requests. The homepage is still offline. Next we’ll test on real phones.
+The first draft switched between two views of a garden. The 18-second demo shows the terminal and a sample website together. The cover changes from sunset to night while the public URL stays the same. The three chapters cover publishing, sharing and updating.
+
+For that demo we checked 11 viewport widths between 320 and 1440 pixels. The demo never uploads files. The invitation form is a local preview and sends no requests. The homepage is still offline. Next we’ll test on real phones.
 
 ### First run from the README
 
