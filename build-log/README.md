@@ -84,9 +84,11 @@ The registry briefly showed a placeholder. A cached 404 outlasted the version ch
 
 ### Garden images on a CDN
 
-We tested 14 images in ten sets of browser visits from one location. Median page load was 113.5 ms with direct delivery, 135 ms on a cache miss and 101 ms on a hit. The HTML, CSS and JavaScript stayed on the original server.
+We preloaded one public garden image in 27 seconds. All four home network probes saw a cache hit on their first request. The two Hong Kong probes took 36 and 23 ms, down from direct medians of 140 and 156 ms. One Shenzhen connection still took 4.62 seconds and then 3.23 seconds. These measurements cover one image.
 
-A warm cache won seven of ten comparisons. One visit still took 419 ms with all 14 images cached, bringing the warm average to 133 ms versus 120 ms direct. Image bytes matched and dragging worked throughout. We kept the original route and want to repeat the test on visitor networks.
+A separate browser test covered 14 images in ten sets of visits from one location. Median page load was 113.5 ms with direct delivery, 135 ms on a cache miss and 101 ms on a hit. The HTML, CSS and JavaScript stayed on the original server.
+
+A warm cache won seven of ten comparisons. One visit still took 419 ms with all 14 images cached, bringing the warm average to 133 ms versus 120 ms direct. Image bytes matched and dragging worked throughout. We kept direct delivery as the default. The next test is a full page load on phones in both cities.
 
 ## 2026-12-23
 
