@@ -174,6 +174,12 @@ We used a signed-in beta account and a project-specific publishing script. A sig
 
 The local homepage now pairs an illustrated walkthrough with a 26-second edit of the Codex conversation and visitor session. The recording uses close-ups, bilingual captions and shortened waits. It covers neither initial setup nor self-service URL naming. Next we want to watch a first-time creator publish their own page and share it across devices.
 
+### Publishing our homepage with DeployPop
+
+We used the DeployPop CLI to publish our [Chinese and English homepage](https://hello.apps.deploypop.com/) as a separate static app. The page loads recordings on demand. The original picnic invitation still works independently.
+
+We verified both players, chapter navigation, and the downloaded sample against the original files. Our static host returned the whole video for a range request. The homepage now downloads each recording once when requested and seeks locally. This is a player workaround. Native byte-range support and self-service subdomains remain open.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
