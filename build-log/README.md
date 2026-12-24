@@ -82,6 +82,12 @@ We checked all 18 files after each release without signing in. All 14 plants loa
 
 The registry briefly showed a placeholder. A cached 404 outlasted the version change, so we waited for the default download URL to work and compared the archive with the tested package. Next we want to check installation on Windows and Linux.
 
+### Garden images on a CDN
+
+We tested 14 images in ten sets of browser visits from one location. Median page load was 113.5 ms with direct delivery, 135 ms on a cache miss and 101 ms on a hit. The HTML, CSS and JavaScript stayed on the original server.
+
+A warm cache won seven of ten comparisons. One visit still took 419 ms with all 14 images cached, bringing the warm average to 133 ms versus 120 ms direct. Image bytes matched and dragging worked throughout. We kept the original route and want to repeat the test on visitor networks.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
