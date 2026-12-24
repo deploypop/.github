@@ -74,6 +74,14 @@ An invited creator ran the deploy command, received a sign-in code in a real Gma
 
 Operators grant access by email address. The platform reserves a send before contacting the provider and stops at a cumulative limit. In isolated tests, revocation blocked existing sessions and outstanding codes, even after access was granted again. This was one inbox. Other mail providers and CLI distribution are next.
 
+### Deploying with npx
+
+We published [deploypop 0.1.0](https://www.npmjs.com/package/deploypop/v/0.1.0) and ran `npx deploypop deploy` from a static project on macOS with an empty npm cache, a new Keychain and no local CLI. The hosted pilot still requires an invitation. The first deployment asked for an email code and upload confirmation. The second reused the session and the same HTTPS link.
+
+We checked all 18 files after each release without signing in. All 14 plants loaded and dragging worked in desktop and mobile-sized Chrome windows. We also tested `npm install -g deploypop` in a separate environment.
+
+The registry briefly showed a placeholder. A cached 404 outlasted the version change, so we waited for the default download URL to work and compared the archive with the tested package. Next we want to check installation on Windows and Linux.
+
 ## 2026-12-23
 
 ### Can several apps share a runtime host?
