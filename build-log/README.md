@@ -20,6 +20,12 @@ The original incidents lacked error codes, so their cause remains unconfirmed. T
 
 After publishing, the CLI uses Chrome on the creator’s computer to check the homepage at desktop and mobile widths. An incomplete check calls for a review of the same release. Interactive features still need separate testing.
 
+### First publish on a chosen subdomain
+
+A new static site passed its desktop and mobile homepage checks 24.2 seconds after the queue receipt. It uploaded once. All four progress requests returned HTTP 200. The first public HTTPS check took 8.83 seconds, below the previous connection limit.
+
+Two software decoders read the same address from the success page and downloaded card. Signed-out browsers at three widths verified the four files and recalculated a shared bill. A physical phone scan and an update through My Apps are still pending.
+
 ## 2026-12-25
 
 ### Browser approval for AI publishing
