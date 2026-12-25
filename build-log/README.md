@@ -44,11 +44,11 @@ External requests are skipped. A homepage check does not cover buttons or busine
 
 ### Sharing a verified page
 
-A local prototype now opens a sharing screen after the desktop and mobile checks pass. The public website still has the previous screen.
+The new sharing screen is live. After publishing a new running pace calculator, we tested its QR codes, download and copied message. Three signed-out Chrome sessions reached the same release and changed the distance and time. All four files matched the originals.
 
-Creators can copy the URL, edit a message, open the system share sheet where available or save a QR image. QR generation runs locally. A version mismatch or incomplete check keeps these shortcuts hidden.
+One progress request returned HTTP 502. The website recovered automatically 1.62 seconds later without a second upload. The desktop and mobile homepage checks passed. The transient error still needs investigation.
 
-We decoded eight Chinese and English screenshots across four widths and two downloaded images. All ten codes matched the published URL. A signed-out browser opened the same release and tested the calculator. We simulated system sharing and cancellation without sending a message. A physical phone scan and production rollout remain to be tested.
+Two independent software scanners decoded the onscreen QR code and the saved image. We also invoked system sharing. Physical camera scanning and delivery through a messaging app remain unverified.
 
 ## 2026-12-24
 
