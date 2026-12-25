@@ -32,9 +32,13 @@ After the creator signed in and approved public access, a signed-out browser ope
 
 ### Checking the page after publishing
 
+A newly published coffee calculator passed the desktop and mobile homepage checks. One progress request returned HTTP 502. The next check confirmed the same release, and a signed-out visitor tested the ratios and bean weight at three widths. All four files matched the originals.
+
 The website and [CLI 0.3.0](https://github.com/deploypop/cli/releases/tag/v0.3.0) now check file references before upload and open the published homepage in Chrome at desktop and mobile widths.
 
 A sample with a missing image and a local address triggered both warnings before upload. A controlled page caused a script error at both widths and horizontal overflow only on mobile. The website runs each check in a new browser container with no network access. The CLI uses the creator’s installed Chrome.
+
+The website now retries a temporarily interrupted progress check up to three times. In Chrome simulations, a single interruption recovered automatically, repeated interruptions paused for manual resumption, and a version mismatch stopped verification. Each test submitted files once.
 
 External requests are skipped. A homepage check does not cover buttons or business workflows. We plan to make the next steps clearer on the sharing screen.
 
