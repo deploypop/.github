@@ -50,6 +50,12 @@ One progress request returned HTTP 502. The website recovered automatically 1.62
 
 Two independent software scanners decoded the onscreen QR code and the saved image. We also invoked system sharing. Physical camera scanning and delivery through a messaging app remain unverified.
 
+### Choosing a subdomain and finding an app
+
+We tested a local prototype of My Apps and subdomain selection. It is not live yet. Creators can accept a suggestion, edit it or keep a random address. An existing site can add one permanent name and keep its original link.
+
+In a temporary database, two accounts tried to claim the same name at once. Only one succeeded. We signed back in and found a new site by name while it was still queued. With a simulated site, both QR codes and the copied link matched the checked address. Public routing and certificate issuance still need a live test.
+
 ## 2026-12-24
 
 ### Isolated builds and image delivery
