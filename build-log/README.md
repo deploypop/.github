@@ -14,11 +14,13 @@ The local beta skill published a new static site. Signed-out visitors could swit
 
 We first simulated browser approval for static, Vite and Node.js projects. The live test used a color picker with no project-specific publishing script. The skill listed two files before upload. After browser approval, the client verified the public release. Independent browser sessions passed interaction checks at three viewport widths. First-time email sign-in, a physical phone and the other two project types still need separate tests.
 
-### A copied skill could not find its CLI
+### Install the publishing skill with one command
 
-We installed the skill from a local directory with the skills CLI in a clean environment. Both Codex and Claude Code installations reported success, but the launcher expected a program outside the copied folder.
+After one installation command, the Codex and Claude Code skill entry points both fetched CLI 0.2.0 and checked a project with Skill 0.2.1.
 
-A candidate launcher reports a missing CLI and completes local file checks when the matching package is installed. Next we need to test the entire path from a clean installation to a live release.
+Copying the old skill lost its CLI. We installed from the [public repository](https://github.com/deploypop/skills) in a clean home directory. The first check downloaded the matching CLI. Both entry points worked offline afterwards and left the project untouched. Publishing still requires an invited email and browser approval.
+
+[Skills.sh](https://www.skills.sh/deploypop/skills/deploypop) now lists the skill. The initial Snyk review flagged the external dependency and the ability to update a hosted app. We added publisher details and a dependency lockfile to the standalone skill. npm rejected a test copy with a mismatched integrity value. Next we plan to check first-time publishing on other desktop systems.
 
 ## 2026-12-24
 
