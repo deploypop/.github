@@ -30,6 +30,14 @@ We dropped a new four-file focus timer onto the live page. Its artwork and style
 
 After the creator signed in and approved public access, a signed-out browser opened the new site. All four files matched the originals byte for byte. We checked three viewport widths and tested pause, resume and reset. With touch emulation, the one-minute timer counted down to zero and restarted. A physical phone test is still pending.
 
+### Checking the page after publishing
+
+A local prototype checked two existing public sites in Chrome at desktop and mobile widths. These checks are not yet available on the public website or in the published CLI.
+
+Before upload, it looks for missing files, paths with incorrect capitalization and references to a local computer. After release verification, it checks the first screen for blank content, resource failures, script errors and layout problems.
+
+Nine controlled cases included a page that looked fine on desktop but was scaled down on a phone. We now distinguish that from horizontal overflow. External requests are skipped and marked for review. The next step is to validate an isolated browser environment. Buttons and business workflows still need separate tests.
+
 ## 2026-12-24
 
 ### Isolated builds and image delivery
