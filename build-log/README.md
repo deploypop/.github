@@ -24,11 +24,11 @@ Copying the old skill lost its CLI. We installed from the [public repository](ht
 
 ### Drag and drop a website
 
-The browser prototype sent a static site to a local build queue. The public website does not accept uploads yet.
+The [website](https://hello.apps.deploypop.com/) now accepts folders, single HTML files and ZIP archives for local preview. Publishing is invite-only.
 
-We tried a single HTML file, a folder and a ZIP. The preview kept scripts and remote assets off. No website files left the browser before confirmation. After sign-in and approval, all three files in the test archive matched the originals byte for byte.
+We dropped a new four-file focus timer onto the live page. Its artwork and styles loaded from the folder without uploading the site. The downloadable example, video playback and both languages also passed browser checks. We verified the same-origin service and confirmed that the original API still rejects direct browser calls.
 
-We simulated the final link check. Next we need to connect the public website and verify a live page as a signed-out visitor.
+We have yet to complete invited sign-in and verify a new public link from this flow.
 
 ## 2026-12-24
 
