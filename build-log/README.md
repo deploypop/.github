@@ -52,9 +52,9 @@ Two independent software scanners decoded the onscreen QR code and the saved ima
 
 ### Choosing a subdomain and finding an app
 
-We tested a local prototype of My Apps and subdomain selection. It is not live yet. Creators can accept a suggestion, edit it or keep a random address. An existing site can add one permanent name and keep its original link.
+My Apps and subdomain selection are live on the website. The full public walkthrough is still pending. Creators can accept a suggestion, edit it or keep a random address. An existing site can add one permanent name and keep its original link.
 
-In a temporary database, two accounts tried to claim the same name at once. Only one succeeded. We signed back in and found a new site by name while it was still queued. With a simulated site, both QR codes and the copied link matched the checked address. Public routing and certificate issuance still need a live test.
+Two accounts competed for the same name in a temporary database. Only one succeeded. After rollout, an existing public example still served the same content. We paused at local preview before uploading a new example. Issuing a certificate for a new name, checking the shared link and updating the site through My Apps remain untested in production.
 
 ## 2026-12-24
 
