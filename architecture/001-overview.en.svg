@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" lang="en" role="img" aria-labelledby="title desc">
-<title id="title">DeployPop · System architecture v0.11</title>
-<desc id="desc">Invited creators sign in, review files and deploy. The CLI verifies the public release before sharing the HTTPS address. Apps are public. The AI skill published a new static site after browser approval. Standalone installation and CLI setup passed clean-environment checks. An invited creator dropped a folder onto the website and published a static site. Signed-out visitor checks passed. The website and CLI check asset references before upload and render the published homepage at desktop and mobile widths in Chrome. The website runs each check in a disposable browser container without network access.</desc>
+<title id="title">DeployPop · System architecture v0.12</title>
+<desc id="desc">Invited creators sign in, review files and deploy. The CLI verifies the public release before sharing the HTTPS address. Apps are public. The AI skill published a new static site after browser approval. Standalone installation and CLI setup passed clean-environment checks. An invited creator dropped a folder onto the website and published a static site. Signed-out visitor checks passed. The website and CLI check asset references before upload and render the published homepage at desktop and mobile widths in Chrome. The website runs each check in a disposable browser container without network access. A local prototype offers share text and downloadable QR cards after successful checks.</desc>
 <defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L12 6 0 12Z" fill="#161616"/></marker></defs>
 <rect width="1440" height="900" fill="white"/><g font-family="Arial, PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
 <text x="52" y="67" font-size="43" font-weight="700" text-anchor="start" fill="#161616">DeployPop</text>
 <path d="M302 32v42" fill="none" stroke="#161616" stroke-width="1.6" />
 <text x="330" y="65" font-size="34" font-weight="600" text-anchor="start" fill="#161616">System architecture</text>
-<text x="1388" y="61" font-size="21" font-weight="500" text-anchor="end" fill="#161616">v0.11    /    2026-12-25</text>
+<text x="1388" y="61" font-size="21" font-weight="500" text-anchor="end" fill="#161616">v0.12    /    2026-12-25</text>
 <path d="M52 94H1388" fill="none" stroke="#161616" stroke-width="2.2" />
 <circle cx="62" cy="131" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="84" y="139" font-size="21" font-weight="400" text-anchor="start" fill="#161616">Ready</text>
@@ -73,6 +73,9 @@
 <g transform="translate(127 590) scale(1)" fill="none" stroke="#161616" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="98" height="67" rx="6"/><path d="M4 19h98M15 11h1m8 0h1m8 0h1M19 34h33M19 46h22"/><path d="M64 36l34 16-15 4 10 17-8 5-10-18-9 12z" fill="white"/></g>
 <text x="182" y="710" font-size="28" font-weight="700" text-anchor="middle" fill="#161616">Visitor · Browser</text>
 <text x="182" y="755" font-size="22" font-weight="400" text-anchor="middle" fill="#161616">Open the app URL</text>
+<circle cx="75" cy="790" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
+<path d="M75 782a8 8 0 0 0 0 16Z" fill="#161616"/>
+<text x="97" y="798" font-size="19" font-weight="400" text-anchor="start" fill="#161616">QR sharing</text>
 <g id="gate">
 <rect x="445" y="576" width="390" height="246" rx="12" fill="white" stroke="#161616" stroke-width="2.4"/>
 <g transform="translate(470 596) scale(1)" fill="none" stroke="#161616" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="18" r="16"/><ellipse cx="18" cy="18" rx="7" ry="16"/><path d="M3 12h30M3 24h30"/></g>

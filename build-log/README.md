@@ -42,6 +42,14 @@ The website now retries a temporarily interrupted progress check up to three tim
 
 External requests are skipped. A homepage check does not cover buttons or business workflows. We plan to make the next steps clearer on the sharing screen.
 
+### Sharing a verified page
+
+A local prototype now opens a sharing screen after the desktop and mobile checks pass. The public website still has the previous screen.
+
+Creators can copy the URL, edit a message, open the system share sheet where available or save a QR image. QR generation runs locally. A version mismatch or incomplete check keeps these shortcuts hidden.
+
+We decoded eight Chinese and English screenshots across four widths and two downloaded images. All ten codes matched the published URL. A signed-out browser opened the same release and tested the calculator. We simulated system sharing and cancellation without sending a message. A physical phone scan and production rollout remain to be tested.
+
 ## 2026-12-24
 
 ### Isolated builds and image delivery
