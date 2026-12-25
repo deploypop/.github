@@ -10,11 +10,15 @@ These notes record tests and limitations at the time of each experiment. For the
 
 ### Browser approval for AI publishing
 
-We tested a local prototype with simulated sign-in, deployment and public responses. A first live release from a new project is still unverified.
+The local beta skill published a new static site. Signed-out visitors could switch palettes and copy a color value.
 
-In Chrome, we tried a static page, a Vite project and a Node.js app. The creator enters the email code in the browser, reviews the files and target, and decides whether to publish. Cancelling an update sent no new upload. When the simulated public endpoint returned an older version, the assistant received no share link.
+We first simulated browser approval for static, Vite and Node.js projects. The live test used a color picker with no project-specific publishing script. The skill listed two files before upload. After browser approval, the client verified the public release. Independent browser sessions passed interaction checks at three viewport widths. First-time email sign-in, a physical phone and the other two project types still need separate tests.
 
-The current npm release still uses the terminal. Next we plan to test an invited account and check the published page on a second device.
+### A copied skill could not find its CLI
+
+We installed the skill from a local directory with the skills CLI in a clean environment. Both Codex and Claude Code installations reported success, but the launcher expected a program outside the copied folder.
+
+A candidate launcher reports a missing CLI and completes local file checks when the matching package is installed. Next we need to test the entire path from a clean installation to a live release.
 
 ## 2026-12-24
 
