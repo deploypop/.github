@@ -22,6 +22,14 @@ Copying the old skill lost its CLI. We installed from the [public repository](ht
 
 [Skills.sh](https://www.skills.sh/deploypop/skills/deploypop) now lists the skill. The initial Snyk review flagged the external dependency and the ability to update a hosted app. We added publisher details and a dependency lockfile to the standalone skill. npm rejected a test copy with a mismatched integrity value. Next we plan to check first-time publishing on other desktop systems.
 
+### Drag and drop a website
+
+The browser prototype sent a static site to a local build queue. The public website does not accept uploads yet.
+
+We tried a single HTML file, a folder and a ZIP. The preview kept scripts and remote assets off. No website files left the browser before confirmation. After sign-in and approval, all three files in the test archive matched the originals byte for byte.
+
+We simulated the final link check. Next we need to connect the public website and verify a live page as a signed-out visitor.
+
 ## 2026-12-24
 
 ### Isolated builds and image delivery
