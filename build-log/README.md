@@ -6,6 +6,16 @@
 
 These notes record tests and limitations at the time of each experiment. For the current release flow, see the [architecture walkthrough](../architecture/003-release.en.md).
 
+## 2026-12-25
+
+### Browser approval for AI publishing
+
+We tested a local prototype with simulated sign-in, deployment and public responses. A first live release from a new project is still unverified.
+
+In Chrome, we tried a static page, a Vite project and a Node.js app. The creator enters the email code in the browser, reviews the files and target, and decides whether to publish. Cancelling an update sent no new upload. When the simulated public endpoint returned an older version, the assistant received no share link.
+
+The current npm release still uses the terminal. Next we plan to test an invited account and check the published page on a second device.
+
 ## 2026-12-24
 
 ### Isolated builds and image delivery
