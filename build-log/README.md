@@ -28,6 +28,14 @@ Both timings start at the queue receipt and end when desktop and mobile checks p
 
 Signed-out visitors opened the updated page at both its chosen and original addresses. All four files matched the second release. Refreshing an existing tab showed the new travel expense field. Two software decoders confirmed that the QR cards still point to the same address. A physical phone scan remains untested.
 
+### App traffic in My Apps
+
+A local test counted four page views across two addresses and estimated two visitors. Production tracking is still off.
+
+A desktop browser opened the original address, refreshed, then opened the chosen address. A simulated mobile browser opened it once. Image loads and background requests added no views. Separate tests covered automatic checks and confirmed that totals survived an update.
+
+My Apps shows today's views, daily visitor estimates, total views, a seven-day chart and a device breakdown. The day starts at midnight in Hong Kong. Shared networks can merge visitors, and network changes can count someone twice. The next step is to verify the counts on a public site.
+
 ## 2026-12-25
 
 ### Browser approval for AI publishing
