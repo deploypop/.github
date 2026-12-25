@@ -28,7 +28,7 @@ The [website](https://hello.apps.deploypop.com/) now accepts folders, single HTM
 
 We dropped a new four-file focus timer onto the live page. Its artwork and styles loaded from the folder without uploading the site. The downloadable example, video playback and both languages also passed browser checks. We verified the same-origin service and confirmed that the original API still rejects direct browser calls.
 
-We have yet to complete invited sign-in and verify a new public link from this flow.
+After the creator signed in and approved public access, a signed-out browser opened the new site. All four files matched the originals byte for byte. We checked three viewport widths and tested pause, resume and reset. With touch emulation, the one-minute timer counted down to zero and restarted. A physical phone test is still pending.
 
 ## 2026-12-24
 
