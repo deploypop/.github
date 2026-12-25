@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" lang="en" role="img" aria-labelledby="title desc">
-<title id="title">DeployPop · System architecture v0.15</title>
-<desc id="desc">Invited creators sign in, review files and deploy. The CLI verifies the public release before sharing the HTTPS address. Apps are public. The AI skill published a new static site after browser approval. Standalone installation and CLI setup passed clean-environment checks. An invited creator dropped a folder onto the website and published a static site. Signed-out visitor checks passed. The website and CLI check asset references before upload and render the published homepage at desktop and mobile widths in Chrome. The website runs each check in a disposable browser container without network access. The website offers share text and downloadable QR cards after successful checks. Software decoding and signed-out visits passed. A physical phone scan remains unverified. App management and subdomain selection are live. The public walkthrough is pending.</desc>
+<title id="title">DeployPop · System architecture v0.16</title>
+<desc id="desc">Invited creators sign in, review files and deploy. The CLI verifies the public release before sharing the HTTPS address. Apps are public. The AI skill published a new static site after browser approval. Skill 0.3.0 pins CLI 0.3.0. The website now checks HTTPS readiness with a dedicated deadline. A slow handshake passed in an isolated test. An invited creator dropped a folder onto the website and published a static site. Signed-out visitor checks passed. The website and CLI check asset references before upload and render the published homepage at desktop and mobile widths in Chrome. The website runs each check in a disposable browser container without network access. The website offers share text and downloadable QR cards after successful checks. Software decoding and signed-out visits passed. A physical phone scan remains unverified. App management and subdomain selection are live. The public walkthrough is pending.</desc>
 <defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L12 6 0 12Z" fill="#161616"/></marker></defs>
 <rect width="1440" height="900" fill="white"/><g font-family="Arial, PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
 <text x="52" y="67" font-size="43" font-weight="700" text-anchor="start" fill="#161616">DeployPop</text>
 <path d="M302 32v42" fill="none" stroke="#161616" stroke-width="1.6" />
 <text x="330" y="65" font-size="34" font-weight="600" text-anchor="start" fill="#161616">System architecture</text>
-<text x="1388" y="61" font-size="21" font-weight="500" text-anchor="end" fill="#161616">v0.15    /    2026-12-25</text>
+<text x="1388" y="61" font-size="21" font-weight="500" text-anchor="end" fill="#161616">v0.16    /    2026-12-26</text>
 <path d="M52 94H1388" fill="none" stroke="#161616" stroke-width="2.2" />
 <circle cx="62" cy="131" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="84" y="139" font-size="21" font-weight="400" text-anchor="start" fill="#161616">Ready</text>
@@ -33,11 +33,11 @@
 <path d="M75 438a8 8 0 0 0 0 16Z" fill="#161616"/>
 <text x="97" y="454" font-size="20" font-weight="400" text-anchor="start" fill="#161616">Live static site via AI</text>
 <circle cx="75" cy="475" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
-<text x="97" y="483" font-size="19" font-weight="400" text-anchor="start" fill="#161616">Standalone skill install</text>
+<text x="97" y="483" font-size="19" font-weight="400" text-anchor="start" fill="#161616">Skill 0.3.0 install</text>
 <circle cx="75" cy="504" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="97" y="512" font-size="19" font-weight="400" text-anchor="start" fill="#161616">Drag-and-drop upload</text>
 <circle cx="75" cy="533" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
-<text x="97" y="541" font-size="19" font-weight="400" text-anchor="start" fill="#161616">Browser checks</text>
+<text x="97" y="541" font-size="19" font-weight="400" text-anchor="start" fill="#161616">HTTPS and page checks</text>
 <circle cx="75" cy="562" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="97" y="570" font-size="19" font-weight="400" text-anchor="start" fill="#161616">App and name controls</text>
 <g id="manager">

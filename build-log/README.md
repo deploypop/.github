@@ -6,6 +6,20 @@
 
 These notes record tests and limitations at the time of each experiment. For the current release flow, see the [architecture walkthrough](../architecture/003-release.en.md).
 
+## 2026-12-26
+
+### Waiting for HTTPS during a first publish
+
+The website now gives HTTPS more time to connect. In an isolated replay, delaying the TLS handshake by 10.49 seconds produced a 502 on the old build. The new build verified the release on its first request.
+
+The original incidents lacked error codes, so their cause remains unconfirmed. The website now records timing and failure categories without recording the address. If the upload receipt is lost, the creator can check the existing release. In browser tests, both initial publishing and updates recovered from interrupted progress checks with a single upload per release.
+
+### Homepage checks in the standalone skill
+
+[Skill 0.3.0](https://github.com/deploypop/skills/releases/tag/v0.3.0) now uses CLI 0.3.0. A clean install flagged a missing image and a request to a local API. Offline reuse passed, and an intentionally incorrect integrity value stopped installation.
+
+After publishing, the CLI uses Chrome on the creator’s computer to check the homepage at desktop and mobile widths. An incomplete check calls for a review of the same release. Interactive features still need separate testing.
+
 ## 2026-12-25
 
 ### Browser approval for AI publishing
