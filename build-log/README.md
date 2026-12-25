@@ -32,11 +32,11 @@ After the creator signed in and approved public access, a signed-out browser ope
 
 ### Checking the page after publishing
 
-A local prototype checked two existing public sites in Chrome at desktop and mobile widths. These checks are not yet available on the public website or in the published CLI.
+The website and [CLI 0.3.0](https://github.com/deploypop/cli/releases/tag/v0.3.0) now check file references before upload and open the published homepage in Chrome at desktop and mobile widths.
 
-Before upload, it looks for missing files, paths with incorrect capitalization and references to a local computer. After release verification, it checks the first screen for blank content, resource failures, script errors and layout problems.
+A sample with a missing image and a local address triggered both warnings before upload. A controlled page caused a script error at both widths and horizontal overflow only on mobile. The website runs each check in a new browser container with no network access. The CLI uses the creator’s installed Chrome.
 
-Nine controlled cases included a page that looked fine on desktop but was scaled down on a phone. We now distinguish that from horizontal overflow. External requests are skipped and marked for review. The next step is to validate an isolated browser environment. Buttons and business workflows still need separate tests.
+External requests are skipped. A homepage check does not cover buttons or business workflows. We plan to make the next steps clearer on the sharing screen.
 
 ## 2026-12-24
 
