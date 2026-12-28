@@ -30,6 +30,12 @@ My Apps now lets you delete an app. Both URLs stop serving the app and the slot 
 
 On the live service we created and deleted an unpublished test app, repeated the request and confirmed cleanup. Isolated tests covered both addresses, competing sessions, quota reuse and temporary resources. We did not delete an existing user app or test a live database under load. Next we’ll monitor cleanup retries.
 
+### Pause and resume an app
+
+My Apps now lets you take an app offline and bring it back at the same URLs. Both the original and named links stop serving the app. The verified version, stored data, traffic history and free slot stay with it. Only deletion frees the slot.
+
+Choose **Resume app** to restart the same version. If verification fails, public access stays closed and you can retry. In isolated tests we checked both links in a browser and confirmed that a Node.js app could read its SQLite data after restarting. Live checks covered sign-in requirements, unpublished apps and an existing public example. We did not pause any user apps. Next we’ll check recovery with MySQL and PostgreSQL under load.
+
 ## 2026-12-26
 
 ### Waiting for HTTPS during a first publish
