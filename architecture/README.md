@@ -10,7 +10,7 @@ Creators can upload static sites in the browser or use the CLI and Skill for sta
 
 ![The control, build and runtime hosts serve two paths, publishing and visiting.](001-overview.en.png)
 
-- **Available now** — Verify your email to publish 10 static sites and one Node.js app with an optional database for free. Visitors need no account.
+- **Available now** — Verify your email to publish 10 static sites and one Node.js app with an optional database for free. Visitors need no account. [My Apps](../build-log/README.md#daily-traffic-and-device-breakdown) shows views, estimated visitors and devices for each of the last seven days.
 - **Prototype only** — [sleep and wake](../build-log/README.md#what-happens-when-someone-visits-a-sleeping-app) and [private access](../build-log/README.md#public-and-private-apps) are outside the hosted release.
 
 ## 003 · Build and release

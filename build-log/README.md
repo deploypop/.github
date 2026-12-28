@@ -16,6 +16,14 @@ Upload a static site in the browser. For Vite source or Node.js, use the [CLI](h
 
 We checked the live signup screen at desktop and phone widths. In an isolated test, a website upload and a CLI upload shared one account. The second Node.js app was rejected. In separate tests, SQLite, MySQL and PostgreSQL each retained a test record after container recreation. Next we’ll check a fresh signup with a real inbox through to a live database app.
 
+### Daily traffic and device breakdown
+
+Traffic is live in My Apps. Select an app and choose a day in the seven-day chart to see views, estimated visitors and devices. Existing apps need no new upload. Counts start when tracking begins.
+
+A controlled test opened the original and named addresses of one public app. We counted four views from an estimated two visitors, with three desktop views and one simulated phone view. Background requests did not add views. We checked the signed-in dashboard in an isolated environment. A physical phone test is still pending.
+
+Daily estimates may merge people on a shared network or split one person across networks. The analytics store keeps no raw IP addresses, browser identifiers or page paths.
+
 ## 2026-12-26
 
 ### Waiting for HTTPS during a first publish

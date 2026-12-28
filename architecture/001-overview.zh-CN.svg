@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" lang="zh-CN" role="img" aria-labelledby="title desc">
-<title id="title">DeployPop · 系统架构 v0.20</title>
-<desc id="desc">官网可上传静态网页，CLI 和 Skill 0.4.0 还支持 Vite 源码和 Node.js。首次验证邮箱即可免费注册，各入口共用 10 个静态网页和 1 个后端应用的名额。创作者确认上传后，管理机安排隔离构建和发布。访客通过 HTTPS 访问公开链接。休眠唤醒和访问统计仅在原型中验证。</desc>
+<title id="title">DeployPop · 系统架构 v0.21</title>
+<desc id="desc">官网可上传静态网页，CLI 和 Skill 0.4.0 还支持 Vite 源码和 Node.js。首次验证邮箱即可免费注册，各入口共用 10 个静态网页和 1 个后端应用的名额。创作者确认上传后，管理机安排隔离构建和发布。访客通过 HTTPS 访问公开链接。作者可在我的应用查看七天浏览趋势、每日访客估算和设备分布。休眠唤醒仍是原型。</desc>
 <defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L12 6 0 12Z" fill="#161616"/></marker></defs>
 <rect width="1440" height="900" fill="white"/><g font-family="Arial, PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
 <text x="52" y="67" font-size="43" font-weight="700" text-anchor="start" fill="#161616">DeployPop</text>
 <path d="M302 32v42" fill="none" stroke="#161616" stroke-width="1.6" />
 <text x="330" y="65" font-size="34" font-weight="600" text-anchor="start" fill="#161616">系统架构</text>
-<text x="1388" y="61" font-size="21" font-weight="500" text-anchor="end" fill="#161616">v0.20    /    2026-12-28</text>
+<text x="1388" y="61" font-size="21" font-weight="500" text-anchor="end" fill="#161616">v0.21    /    2026-12-28</text>
 <path d="M52 94H1388" fill="none" stroke="#161616" stroke-width="2.2" />
 <circle cx="62" cy="131" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="84" y="139" font-size="21" font-weight="400" text-anchor="start" fill="#161616">已就绪</text>
@@ -89,8 +89,7 @@
 <circle cx="479" cy="755" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
 <path d="M479 747a8 8 0 0 0 0 16Z" fill="#161616"/>
 <text x="501" y="763" font-size="23" font-weight="400" text-anchor="start" fill="#161616">空闲休眠与请求唤醒</text>
-<circle cx="479" cy="793" r="8.2" stroke="#161616" stroke-width="2" fill="white"/>
-<path d="M479 785a8 8 0 0 0 0 16Z" fill="#161616"/>
+<circle cx="479" cy="793" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="501" y="801" font-size="23" font-weight="400" text-anchor="start" fill="#161616">按应用统计浏览量与访客</text>
 </g>
 <text x="809" y="624" font-size="18" font-weight="400" text-anchor="end" fill="#484848">逻辑组件</text>
