@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" lang="zh-CN" role="img" aria-labelledby="title desc">
-<title id="title">DeployPop · 系统架构 v0.27</title>
-<desc id="desc">官网支持本机资源路径修复、手机适配和导出诊断单。用户可将修复任务复制给本地 AI，浏览器不会直接操作编辑器。官网可上传静态网页，CLI 0.4.0 和 Skill 0.5.0 还支持 Vite 源码和 Node.js。获得授权后，本地 Agent 可修改源码并复检，上传前仍由作者在浏览器确认。Gmail 网页版已实测中英文 HTML 验证码邮件并完成官网登录。首次验证邮箱即可免费注册，各入口共用 10 个静态网页和 1 个后端应用的名额。手动下线保留地址、版本、数据和名额，恢复检查通过才重新开放访问。删除应用立即释放名额，原网址停止路由，后台按归属清理资源。创作者确认上传后，管理机安排隔离构建和发布。访客通过 HTTPS 访问公开链接。已上线的应用可以验证并绑定一个独立域名。第三方域名的公网证书仍待实测。作者可在我的应用查看七天浏览趋势、每日访客估算和设备分布。自动休眠与访问唤醒仍是原型。</desc>
+<title id="title">DeployPop · 系统架构 v0.28</title>
+<desc id="desc">官网支持本机资源路径修复、手机适配和导出诊断单。用户可将修复任务复制给本地 AI，浏览器不会直接操作编辑器。官网可上传静态网页，Skill 0.6.0 开始在使用时检查签名更新，旧版须手动升级一次。CLI 0.4.0 和 Skill 0.6.0 还支持 Vite 源码和 Node.js。获得授权后，本地 Agent 可修改源码并复检，上传前仍由作者在浏览器确认。Gmail 网页版已实测中英文 HTML 验证码邮件并完成官网登录。首次验证邮箱即可免费注册，各入口共用 10 个静态网页和 1 个后端应用的名额。手动下线保留地址、版本、数据和名额，恢复检查通过才重新开放访问。删除应用立即释放名额，原网址停止路由，后台按归属清理资源。创作者确认上传后，管理机安排隔离构建和发布。访客通过 HTTPS 访问公开链接。已上线的应用可以验证并绑定一个独立域名。第三方域名的公网证书仍待实测。作者可在我的应用查看七天浏览趋势、每日访客估算和设备分布。自动休眠与访问唤醒仍是原型。</desc>
 <defs><marker id="arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L12 6 0 12Z" fill="#161616"/></marker></defs>
 <rect width="1440" height="900" fill="white"/><g font-family="Arial, PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
 <text x="52" y="67" font-size="43" font-weight="700" text-anchor="start" fill="#161616">DeployPop</text>
 <path d="M302 32v42" fill="none" stroke="#161616" stroke-width="1.6" />
 <text x="330" y="65" font-size="34" font-weight="600" text-anchor="start" fill="#161616">系统架构</text>
-<text x="1388" y="61" font-size="21" font-weight="500" text-anchor="end" fill="#161616">v0.27    /    2026-12-28</text>
+<text x="1388" y="61" font-size="21" font-weight="500" text-anchor="end" fill="#161616">v0.28    /    2026-12-28</text>
 <path d="M52 94H1388" fill="none" stroke="#161616" stroke-width="2.2" />
 <circle cx="62" cy="131" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="84" y="139" font-size="21" font-weight="400" text-anchor="start" fill="#161616">已就绪</text>
@@ -33,7 +33,7 @@
 <path d="M75 438a8 8 0 0 0 0 16Z" fill="#161616"/>
 <text x="97" y="454" font-size="20" font-weight="400" text-anchor="start" fill="#161616">AI 静态站公网首发</text>
 <circle cx="75" cy="475" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
-<text x="97" y="483" font-size="19" font-weight="400" text-anchor="start" fill="#161616">Skill 0.5.0 修复复检</text>
+<text x="97" y="483" font-size="19" font-weight="400" text-anchor="start" fill="#161616">Skill 0.6.0 自动更新</text>
 <circle cx="75" cy="504" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>
 <text x="97" y="512" font-size="19" font-weight="400" text-anchor="start" fill="#161616">官网拖拽发布</text>
 <circle cx="75" cy="533" r="8.2" stroke="#161616" stroke-width="2" fill="#161616"/>

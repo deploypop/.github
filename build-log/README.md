@@ -68,6 +68,12 @@ The walkthrough is redrawn in code from the real pages. It is not a screen recor
 
 After the switch we checked both language versions, fonts and images from outside. Unauthenticated management requests were still rejected and existing public examples still opened. Phone widths were checked locally with the same page only. We did not run a real signup and publish on the new version or test on a physical phone. Next we’ll ask someone new to deployment to follow the install steps and note where they get stuck.
 
+### Signed updates for the DeployPop Skill
+
+[Skill 0.6.0](https://github.com/deploypop/skills/releases/tag/v0.6.0) checks for compatible updates on use, at most once every 24 hours. If you have 0.5.0 or earlier, [run the install command](https://github.com/deploypop/skills#install) once more and start a new conversation.
+
+We used a simulated earlier loader to fetch the public signed bundle, switch versions and run local checks offline. Both local Codex and Claude Code entry points passed. An incompatible release prompts a manual install. Failed preparation leaves the working version available. Next we’ll check the first upgrade between two public releases with this loader.
+
 ## 2026-12-26
 
 ### Waiting for HTTPS during a first publish
