@@ -6,6 +6,16 @@
 
 These notes record tests and limitations at the time of each experiment. For the current release flow, see the [architecture walkthrough](../architecture/003-release.en.md).
 
+## 2026-12-28
+
+### Free signup by email
+
+Verify your email to publish up to 10 static sites and one Node.js app with an optional database for free. All app URLs are public.
+
+Upload a static site in the browser. For Vite source or Node.js, use the [CLI](https://github.com/deploypop/cli/releases/tag/v0.4.0) or [Skill](https://github.com/deploypop/skills/releases/tag/v0.4.0). Both are now at 0.4.0.
+
+We checked the live signup screen at desktop and phone widths. In an isolated test, a website upload and a CLI upload shared one account. The second Node.js app was rejected. In separate tests, SQLite, MySQL and PostgreSQL each retained a test record after container recreation. Next we’ll check a fresh signup with a real inbox through to a live database app.
+
 ## 2026-12-26
 
 ### Waiting for HTTPS during a first publish

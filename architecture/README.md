@@ -4,13 +4,13 @@
 
 ## 001 · System overview
 
-Creators publish through the CLI. Visitors open the app directly through the gateway. The build host stays out of the visitor’s request path.
+Creators can upload static sites in the browser or use the CLI and Skill for static sites and Node.js apps. Visitors open the app directly through the gateway. The build host stays out of the visitor’s request path.
 
 [SVG](001-overview.en.svg) · [PNG](001-overview.en.png) · [Resource model](https://github.com/deploypop/server/blob/main/docs/architecture.md)
 
 ![The control, build and runtime hosts serve two paths, publishing and visiting.](001-overview.en.png)
 
-- **Available in the beta** — invited creators can publish and update a public URL. Visitors need no account.
+- **Available now** — Verify your email to publish 10 static sites and one Node.js app with an optional database for free. Visitors need no account.
 - **Prototype only** — [sleep and wake](../build-log/README.md#what-happens-when-someone-visits-a-sleeping-app) and [private access](../build-log/README.md#public-and-private-apps) are outside the hosted release.
 
 ## 003 · Build and release

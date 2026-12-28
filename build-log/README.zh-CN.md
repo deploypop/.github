@@ -6,6 +6,16 @@
 
 这里按日期保留每次实验的结果和当时的限制。当前发布流程见[架构说明](../architecture/003-release.zh-CN.md)。
 
+## 2026-12-28
+
+### 验证邮箱即可免费注册
+
+官网已开放邮箱注册，每个账号可免费发布 10 个静态网页和 1 个可带数据库的 Node.js 应用。
+
+静态网页可直接在官网上传，Vite 源码或 Node.js 应用可用 [CLI](https://github.com/deploypop/cli/releases/tag/v0.4.0) 或 [Skill](https://github.com/deploypop/skills/releases/tag/v0.4.0) 发布。两者均已更新到 0.4.0。应用网址公开，任何人都能打开。
+
+公网注册入口已通过桌面和手机宽度检查。隔离实测中，官网和 CLI 共用一个账号，第二个 Node.js 应用被拦截。另行重建容器后，SQLite、MySQL 和 PostgreSQL 均能读回测试记录。下一步用真实邮箱从新注册走到带库应用公网发布。
+
 ## 2026-12-26
 
 ### 首次发布时等待 HTTPS 就绪
