@@ -46,7 +46,7 @@ With the live page loaded and the network disconnected, we tested fixes, undo an
 
 [DeployPop Skill 0.5.0](https://github.com/deploypop/skills/releases/tag/v0.5.0) is live. Ask your coding agent to fix publishing problems in your project and retest locally. Check-only requests leave files unchanged. You still approve each public upload in the browser.
 
-In isolated tests, an agent corrected asset references and a fixed-width layout, then checked a button at three widths. A Node.js example passed file checks but failed to start. The agent fixed the start command, port and production listener. We checked the local HTTP responses and captured the production listen arguments without deploying the example. The next check is reachability through a real container gateway.
+In isolated tests, an agent corrected asset references and a fixed-width layout, then checked a button at three widths. For a Vite gallery, the agent fixed a broken import and rebuilt the site. The output passed mobile and desktop checks. A Node.js example passed file checks but failed to start. The agent fixed the start command, port and production listener. We checked the local HTTP responses and captured the production listen arguments without deploying the example. The next check is reachability through a real container gateway.
 
 ## 2026-12-26
 
