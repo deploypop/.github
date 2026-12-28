@@ -11,6 +11,7 @@ Creators can upload static sites in the browser or use the CLI and Skill for sta
 ![The control, build and runtime hosts serve two paths, publishing and visiting.](001-overview.en.png)
 
 - **Available now** — Verify your email to publish 10 static sites and one Node.js app with an optional database for free. Visitors need no account. [My Apps](../build-log/README.md#daily-traffic-and-device-breakdown) shows views, estimated visitors and devices for each of the last seven days.
+- **Coding agents** — [Skill 0.5.0](../build-log/README.md#local-agents-fix-and-retest-projects) supports authorized source edits and local checks before browser approval.
 - **Local repairs** — [Fix website files before publishing](../build-log/README.md#fix-website-files-before-publishing) or copy a task for a local coding agent.
 - **Manual controls** — [Pause and resume an app](../build-log/README.md#pause-and-resume-an-app) at the same URLs. The app keeps its data and slot.
 - **App deletion** — [Delete an app](../build-log/README.md#delete-an-app-and-free-its-slot) to stop serving both URLs and free the slot. The subdomain stays reserved.
