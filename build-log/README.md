@@ -48,6 +48,12 @@ With the live page loaded and the network disconnected, we tested fixes, undo an
 
 In isolated tests, an agent corrected asset references and a fixed-width layout, then checked a button at three widths. For a Vite gallery, the agent fixed a broken import and rebuilt the site. The output passed mobile and desktop checks. A Node.js example passed file checks but failed to start. The agent fixed the start command, port and production listener. We checked the local HTTP responses and captured the production listen arguments without deploying the example. The next check is reachability through a real container gateway.
 
+### Connect a custom domain
+
+In My Apps, you can now connect one domain to a published app. Keep the TXT record for ownership checks. Point the domain to the displayed A record or use a CNAME for a subdomain. The original link still works.
+
+Isolated tests covered conflicting claims, expired verification, pause, resume and removal. With a private test CA, the gateway served the right app and returned 404 after disconnection even with a cached certificate. We checked the live site, existing links and rejection of anonymous requests. Next we’ll test public certificate issuance on a domain we control.
+
 ## 2026-12-26
 
 ### Waiting for HTTPS during a first publish
