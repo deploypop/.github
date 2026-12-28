@@ -60,6 +60,14 @@ DeployPop now sends bilingual HTML sign-in emails. The eight digits stay togethe
 
 A test message in Gmail on the web preserved a leading zero. We then requested a real code from My Apps, signed in and closed the test session. Browser previews passed at three widths. Mobile mail apps and other providers are next.
 
+### Redesigned website with install steps
+
+The new website is live. It spells out how to install the Skill and the CLI, and adds a 26-second animated walkthrough of a first publish.
+
+The walkthrough is redrawn in code from the real pages. It is not a screen recording, and its files, email, URL and code are made up. It follows a dropped file through one image path fix, email verification, a copied link and a friend opening it on a phone. A new section covers what you can do after publishing: update at the same URL, view traffic, pause or delete, and connect your own domain. If you have no file yet, a built-in pace calculator sample lets you try the flow. Sign in and free signup are in the header.
+
+After the switch we checked both language versions, fonts and images from outside. Unauthenticated management requests were still rejected and existing public examples still opened. Phone widths were checked locally with the same page only. We did not run a real signup and publish on the new version or test on a physical phone. Next we’ll ask someone new to deployment to follow the install steps and note where they get stuck.
+
 ## 2026-12-26
 
 ### Waiting for HTTPS during a first publish
