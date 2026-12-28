@@ -54,6 +54,12 @@ In My Apps, you can now connect one domain to a published app. Keep the TXT reco
 
 Isolated tests covered conflicting claims, expired verification, pause, resume and removal. With a private test CA, the gateway served the right app and returned 404 after disconnection even with a cached certificate. We checked the live site, existing links and rejection of anonymous requests. Next we’ll test public certificate issuance on a domain we control.
 
+### HTML sign-in emails
+
+DeployPop now sends bilingual HTML sign-in emails. The eight digits stay together for copying, with the five-minute expiry just below.
+
+A test message in Gmail on the web preserved a leading zero. We then requested a real code from My Apps, signed in and closed the test session. Browser previews passed at three widths. Mobile mail apps and other providers are next.
+
 ## 2026-12-26
 
 ### Waiting for HTTPS during a first publish
