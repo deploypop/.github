@@ -24,6 +24,12 @@ A controlled test opened the original and named addresses of one public app. We 
 
 Daily estimates may merge people on a shared network or split one person across networks. The analytics store keeps no raw IP addresses, browser identifiers or page paths.
 
+### Delete an app and free its slot
+
+My Apps now lets you delete an app. Both URLs stop serving the app and the slot becomes available immediately. The named address stays reserved. Deletion cannot be undone. Back up any data first. Removing persistent data requires a separate confirmation.
+
+On the live service we created and deleted an unpublished test app, repeated the request and confirmed cleanup. Isolated tests covered both addresses, competing sessions, quota reuse and temporary resources. We did not delete an existing user app or test a live database under load. Next we’ll monitor cleanup retries.
+
 ## 2026-12-26
 
 ### Waiting for HTTPS during a first publish
