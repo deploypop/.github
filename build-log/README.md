@@ -36,6 +36,12 @@ My Apps now lets you take an app offline and bring it back at the same URLs. Bot
 
 Choose **Resume app** to restart the same version. If verification fails, public access stays closed and you can retry. In isolated tests we checked both links in a browser and confirmed that a Node.js app could read its SQLite data after restarting. Live checks covered sign-in requirements, unpublished apps and an existing public example. We did not pause any user apps. Next we’ll check recovery with MySQL and PostgreSQL under load.
 
+### Fix website files before publishing
+
+The website can now match broken links to local assets and add missing mobile viewport settings. A small model runs in your browser to match filenames. Review the proposed changes, undo them or download a corrected ZIP. You can also copy a repair task or save a diagnostic report for a coding agent. Check the filenames before sharing the report.
+
+With the live page loaded and the network disconnected, we tested fixes, undo and downloads at three screen widths. In a separate test with a simulated publishing service, a broken page passed both desktop and mobile checks after an update at the same URL. The website cannot directly edit local source files or launch an agent. Next we want to test a complete handoff on more real projects.
+
 ## 2026-12-26
 
 ### Waiting for HTTPS during a first publish
