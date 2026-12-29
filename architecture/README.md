@@ -13,7 +13,7 @@ Creators can upload static sites in the browser or use the CLI and Skill for sta
 - **Available now** — Verify your email to publish 10 static sites and one Node.js or Go app for free. Managed databases require Node.js. Visitors need no account. [My Apps](../build-log/README.md#daily-traffic-and-device-breakdown) shows views, estimated visitors and devices for each of the last seven days.
 - **Custom domains** — [Connect one domain](../build-log/README.md#connect-a-custom-domain) per published app. HTTPS was tested with a private CA. Public issuance for a third-party domain is pending verification.
 - **Platform upgrades** — [Signed upgrades](../build-log/README.md#upgrading-deploypop-with-its-own-cli) passed live checks. Rollback across a database change was tested in isolation.
-- **Go deployment** — [A standard library app passed hosted deployment and public checks](../build-log/README.md#go-deployment-with-the-npm-cli). Third-party module downloads remain untested on the hosted service.
+- **Go deployment** — [An in-place Gin update](../build-log/README.md#go-deployment-with-the-npm-cli) downloaded 30 modules with a temporary proxy. Automatic downloads remain off by default.
 - **Skill updates** — [Skill 0.6.0](../build-log/README.md#signed-updates-for-the-deploypop-skill) checks for signed updates on use. Earlier installations require one manual upgrade.
 - **Coding agents** — [Skill 0.5.0](../build-log/README.md#local-agents-fix-and-retest-projects) supports authorized source edits and local checks before browser approval.
 - **Local repairs** — [Fix website files before publishing](../build-log/README.md#fix-website-files-before-publishing) or copy a task for a local coding agent.

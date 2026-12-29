@@ -18,11 +18,13 @@ Go preflight checks project files only. We tested hosted publishing separately b
 
 ### Go deployment with the npm CLI
 
-We published a Go app using CLI 0.5.0 from npm. The app uses only the standard library. Visitors received a fresh response each time they pressed the button.
+We updated a Go app to Gin at its existing URL using the npm CLI. A temporary proxy supplied 30 modules. We restored the original builder settings after the test.
 
-After browser approval of three files, the hosted build took about 34 seconds. The homepage and API returned the same release ID and image digest as the CLI. Clicking the button produced a new response ID at browser widths of 1440, 390 and 320 pixels.
+The first release used only the standard library. After browser approval of three files, the hosted build took about 34 seconds. The homepage and API returned the same release ID and image digest as the CLI. Clicking the button produced a new response ID at browser widths of 1440, 390 and 320 pixels.
 
-Go and Node.js share a single backend slot. Only Node.js supports managed databases. Next we plan to test a Go app that imports a public third-party module.
+The first Gin build lacked dependencies and failed. The original app stayed online. With the proxy enabled, CLI 0.5.0 reported 30 module downloads, zero cache hits and a build time of about 96 seconds. The URL and slot count stayed the same. The API identified Gin, and the button worked at all three widths.
+
+Go and Node.js share a single backend slot. Only Node.js supports managed databases. Automatic downloads remain off by default. Check the [module source](https://github.com/deploypop/server/blob/main/docs/build.md#go-modules) before rebuilding. Next we plan to verify a lasting setup compatible with signed platform checks.
 
 ## 2026-12-29
 
