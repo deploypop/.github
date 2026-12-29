@@ -10,21 +10,25 @@ These notes record tests and limitations at the time of each experiment. For the
 
 ### CLI and signed Skill release
 
-We released CLI 0.5.0 and Skill 0.7.0 and verified that the previous Skill can update automatically and check a Go project offline.
+CLI 0.5.1 and signed Skill 0.7.1 are available. We checked the new Go build diagnostics against a previous failure.
 
-The package downloaded from [npm](https://www.npmjs.com/package/deploypop/v/0.5.0) matched the tested archive byte for byte. [Skill 0.6.0](https://github.com/deploypop/skills/releases/tag/v0.6.0) fetched the [signed update](https://github.com/deploypop/skills/releases/tag/v0.7.0) from GitHub. Both static and Go preflight checks then worked offline. Earlier versions need a one-time reinstall.
+We first shipped CLI 0.5.0 and Skill 0.7.0. The package downloaded from [npm](https://www.npmjs.com/package/deploypop/v/0.5.0) matched the tested archive byte for byte. [Skill 0.6.0](https://github.com/deploypop/skills/releases/tag/v0.6.0) fetched the [signed update](https://github.com/deploypop/skills/releases/tag/v0.7.0) from GitHub. Both static and Go preflight checks then worked offline. Earlier versions need a one-time reinstall.
 
-Go preflight checks project files only. We tested hosted publishing separately below.
+We downloaded CLI 0.5.1 from [npm](https://www.npmjs.com/package/deploypop/v/0.5.1), checked the archive and replayed the error code and two zero counters from the failed build using a simulated API. The CLI points to go.sum, the module proxy or preloaded modules and a local compile command. Missing counters alone do not trigger that advice. Skill 0.7.0 automatically upgraded to [signed version 0.7.1](https://github.com/deploypop/skills/releases/tag/v0.7.1) and passed offline preflight.
 
 ### Go deployment with the npm CLI
 
-We updated a Go app to Gin at its existing URL using the npm CLI. A temporary proxy supplied 30 modules. We restored the original builder settings after the test.
+A signed upgrade enabled the official Go proxy for hosted apps. An in-place Gin update reused 30 cached modules and downloaded one.
 
 The first release used only the standard library. After browser approval of three files, the hosted build took about 34 seconds. The homepage and API returned the same release ID and image digest as the CLI. Clicking the button produced a new response ID at browser widths of 1440, 390 and 320 pixels.
 
-The first Gin build lacked dependencies and failed. The original app stayed online. With the proxy enabled, CLI 0.5.0 reported 30 module downloads, zero cache hits and a build time of about 96 seconds. The URL and slot count stayed the same. The API identified Gin, and the button worked at all three widths.
+The first Gin build lacked dependencies and failed. The original app stayed online. With the proxy enabled, CLI 0.5.0 reported 30 module downloads, zero cache hits and a build time of about 96 seconds. The URL and slot count stayed the same. The API identified Gin, and the button worked at all three widths. We removed the temporary proxy setting after this test.
 
-Go and Node.js share a single backend slot. Only Node.js supports managed databases. Automatic downloads remain off by default. Check the [module source](https://github.com/deploypop/server/blob/main/docs/build.md#go-modules) before rebuilding. Next we plan to verify a lasting setup compatible with signed platform checks.
+We then included the proxy choice in the signed builder, keeping the existing configuration checks. Signature verification and deployment passed. The previous signed version remains available for rollback. We tested rejection of a modified binary, upgrade and rollback in isolation. We did not roll back production. Platform builds still use preloaded modules.
+
+Using CLI 0.5.1 from npm, we added a public UUID dependency to the same app. The build took about 91 seconds. The URL and slot count stayed the same. Three requests returned distinct UUIDs, each matching its response header. The homepage and API served the same new image. The button worked at all three widths.
+
+The proxy sees public module paths and versions. Self-hosted builders default to offline operation. Check the [module source](https://github.com/deploypop/server/blob/main/docs/build.md#go-modules) before building. Go and Node.js share a single backend slot. Only Node.js supports managed databases. Next we plan to check the guidance users see during a proxy outage.
 
 ## 2026-12-29
 

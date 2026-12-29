@@ -10,21 +10,25 @@
 
 ### CLI 与签名技能同步发布
 
-CLI 0.5.0 和 Skill 0.7.0 已发布，实测 Skill 0.6.0 能自动升级并离线检查 Go 项目。
+CLI 0.5.1 和签名 Skill 0.7.1 已发布，实测新版能针对 Go 构建失败给出排查建议。
 
-从 [npm](https://www.npmjs.com/package/deploypop/v/0.5.0) 重新下载的包与测试包逐字节一致。用 [Skill 0.6.0](https://github.com/deploypop/skills/releases/tag/v0.6.0) 从 GitHub 获取[签名更新](https://github.com/deploypop/skills/releases/tag/v0.7.0)后，静态网页和 Go 模块都能离线预检。更早的技能需要手动安装一次。
+当天先发布了 CLI 0.5.0 和 Skill 0.7.0。从 [npm](https://www.npmjs.com/package/deploypop/v/0.5.0) 重新下载的包与测试包逐字节一致。用 [Skill 0.6.0](https://github.com/deploypop/skills/releases/tag/v0.6.0) 从 GitHub 获取[签名更新](https://github.com/deploypop/skills/releases/tag/v0.7.0)后，静态网页和 Go 模块都能离线预检。更早的技能需要手动安装一次。
 
-Go 预检只检查项目文件。实际发布和公网验证见下文。
+随后从 [npm](https://www.npmjs.com/package/deploypop/v/0.5.1) 重新下载 CLI 0.5.1，核对发布包后，用模拟接口重放上次失败的错误码和两项零计数。新版提示检查 go.sum、模块代理或预置依赖，并给出本机编译命令。缺少计数时不会推断下载失败。Skill 0.7.0 可自动升级到[签名版 0.7.1](https://github.com/deploypop/skills/releases/tag/v0.7.1)，升级后离线预检通过。
 
 ### 用 npm CLI 发布 Go 应用
 
-实测用 npm CLI 将 Go 应用原址更新为 Gin，临时启用代理后下载了 30 个模块，现已恢复原配置。
+托管版已通过签名升级启用 Go 官方代理，实测 Gin 原址更新命中 30 个模块、下载 1 个。
 
 首版只用标准库。在浏览器确认 3 个文件后，线上构建耗时约 34 秒。首页和接口返回的发布 ID、镜像摘要均与 CLI 一致。在 1440、390 和 320 像素宽的浏览器中点击复测，响应编号都发生了变化。
 
-改用 Gin 后，第一次更新没有取得依赖，构建失败。原网址继续提供首版。临时启用模块代理后，CLI 0.5.0 显示下载 30 个模块、缓存命中 0，构建约 96 秒。原网址和名额保持不变，接口返回 Gin 标识，三个浏览器宽度的按钮复测均通过。
+改用 Gin 后，第一次更新没有取得依赖，构建失败。原网址继续提供首版。临时启用模块代理后，CLI 0.5.0 显示下载 30 个模块、缓存命中 0，构建约 96 秒。原网址和名额保持不变，接口返回 Gin 标识，三个浏览器宽度的按钮复测均通过。这次测试结束后撤下了临时配置。
 
-Go 和 Node.js 共用一个后端名额，只有 Node.js 可绑定托管数据库。当前托管环境未常开自动下载。后续构建要先确认[模块来源](https://github.com/deploypop/server/blob/main/docs/build.md#go-modules)。下一步验证如何在保留平台签名检查的前提下持续提供依赖。
+随后把代理选择放进签名构建器，保留原有配置检查。验签和上线通过，旧签名版本保留为回退目标。隔离测试验证了篡改拒绝、升级和回退，未在生产执行回退。平台自构建沿用预置依赖。
+
+用 npm CLI 0.5.1 在原应用引入一个新的公开 UUID 依赖。构建约 91 秒，网址和名额未变。三次请求生成了三个不同的 UUID，每次响应头与正文一致。首页和接口使用同一新版镜像，三个宽度的按钮复测均通过。
+
+代理可见公开模块名和版本。自建环境默认离线，请先核对[模块来源](https://github.com/deploypop/server/blob/main/docs/build.md#go-modules)。Go 和 Node.js 共用一个后端名额，只有 Node.js 可绑定托管数据库。下一步检查代理不可用时的用户提示。
 
 ## 2026-12-29
 
