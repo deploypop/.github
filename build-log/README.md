@@ -6,6 +6,14 @@
 
 These notes record tests and limitations at the time of each experiment. For the current release flow, see the [architecture walkthrough](../architecture/003-release.en.md).
 
+## 2026-12-29
+
+### Preview and publishing prototype
+
+In a local prototype, we switched dashboard sections 21 times without losing the preview or seeing an empty content area in the sampled frames.
+
+We tested the journey from selecting a webpage to trying it as a visitor at seven viewport widths. Email verification and publishing were simulated. The next step is to repeat the test with real sign-in and publishing on a test system.
+
 ## 2026-12-28
 
 ### Free signup by email
