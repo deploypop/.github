@@ -10,7 +10,9 @@ These notes record tests and limitations at the time of each experiment. For the
 
 ### Preview and publishing prototype
 
-In a local prototype, we switched dashboard sections 21 times without losing the preview or seeing an empty content area in the sampled frames.
+In a local prototype, we verified at 15 viewport widths that people can switch dashboard sections without reopening the menu.
+
+Our earlier test reopened the menu between clicks on narrow screens, masking the problem. The sidebar now keeps its text labels in split view and uses icons with short labels at phone widths. In a separate desktop test, the preview stayed in place across 21 clicks and we saw no empty content area in the sampled frames.
 
 We tested the journey from selecting a webpage to trying it as a visitor at seven viewport widths. Email verification and publishing were simulated. The next step is to repeat the test with real sign-in and publishing on a test system.
 
