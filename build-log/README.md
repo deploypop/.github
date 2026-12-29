@@ -16,6 +16,8 @@ Our earlier test reopened the menu between clicks on narrow screens, masking the
 
 We also simulated loading placeholders in six dashboard sections. At desktop and phone widths, the main panels kept their position and size as content appeared. Revisiting a loaded section showed its content immediately.
 
+The dashboard prototype now includes app search, deployment filters, failure details, renaming, and simulated domain verification. After an update, we restored a saved copy as a new version and confirmed the original page in preview. Entries without saved files cannot be restored.
+
 We tested the journey from selecting a webpage to trying it as a visitor at seven viewport widths. Email verification and publishing were simulated. The next step is to repeat the test with real sign-in and publishing on a test system.
 
 ## 2026-12-28
