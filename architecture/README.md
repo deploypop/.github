@@ -12,6 +12,8 @@ Creators can upload static sites in the browser or use the CLI and Skill for sta
 
 - **Available now** — Verify your email to publish 10 static sites and one Node.js app with an optional database for free. Visitors need no account. [My Apps](../build-log/README.md#daily-traffic-and-device-breakdown) shows views, estimated visitors and devices for each of the last seven days.
 - **Custom domains** — [Connect one domain](../build-log/README.md#connect-a-custom-domain) per published app. HTTPS was tested with a private CA. Public issuance for a third-party domain is pending verification.
+- **Platform upgrades** — [Signed upgrades](../build-log/README.md#upgrading-deploypop-with-its-own-cli) passed live checks. Rollback across a database change was tested in isolation.
+- **Local checks** — [CLI 0.5.0 and Skill 0.7.0](../build-log/README.md#cli-and-signed-skill-release) can check Go modules. Publishing requires a Go-enabled server.
 - **Skill updates** — [Skill 0.6.0](../build-log/README.md#signed-updates-for-the-deploypop-skill) checks for signed updates on use. Earlier installations require one manual upgrade.
 - **Coding agents** — [Skill 0.5.0](../build-log/README.md#local-agents-fix-and-retest-projects) supports authorized source edits and local checks before browser approval.
 - **Local repairs** — [Fix website files before publishing](../build-log/README.md#fix-website-files-before-publishing) or copy a task for a local coding agent.

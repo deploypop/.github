@@ -6,6 +6,16 @@
 
 These notes record tests and limitations at the time of each experiment. For the current release flow, see the [architecture walkthrough](../architecture/003-release.en.md).
 
+## 2026-12-30
+
+### CLI and signed Skill release
+
+We released CLI 0.5.0 and Skill 0.7.0 and verified that the previous Skill can update automatically and check a Go project offline.
+
+The package downloaded from [npm](https://www.npmjs.com/package/deploypop/v/0.5.0) matched the tested archive byte for byte. [Skill 0.6.0](https://github.com/deploypop/skills/releases/tag/v0.6.0) fetched the [signed update](https://github.com/deploypop/skills/releases/tag/v0.7.0) from GitHub. Both static and Go preflight checks then worked offline. Earlier versions need a one-time reinstall.
+
+Go preflight checks project files only. Next we plan to publish a project on a Go-enabled host and open the result as a visitor.
+
 ## 2026-12-29
 
 ### Preview and publishing prototype
@@ -21,6 +31,14 @@ The dashboard prototype now includes app search, deployment filters, failure det
 The local prototype now connects file selection, a one-hour preview, simulated email verification and a final publishing check. We tested ending the preview early, expiry, resending a code and switching between creating an app and updating one. The draft survived verification. The temporary preview stays in the browser and has no public URL.
 
 We tested the journey from selecting a webpage to trying it as a visitor at seven viewport widths. Email verification and publishing were simulated. The next step is to repeat the test with real sign-in and publishing on a test system.
+
+### Upgrading DeployPop with its own CLI
+
+We ran the CLI from source to upgrade DeployPop and verified public access and email sign-in.
+
+We tested backup restoration and database migration before switching versions with an independently reviewed, signed manifest. App publishing permissions stayed the same. We tested rollback across a schema change in isolation. The live upgrade did not require a rollback.
+
+The npm package was still at 0.4.0 that day. The administrator commands shipped in [CLI 0.5.0](https://github.com/deploypop/cli/releases/tag/v0.5.0) the following day.
 
 ## 2026-12-28
 
