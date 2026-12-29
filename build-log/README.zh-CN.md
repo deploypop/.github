@@ -14,7 +14,15 @@ CLI 0.5.0 和 Skill 0.7.0 已发布，实测 Skill 0.6.0 能自动升级并离�
 
 从 [npm](https://www.npmjs.com/package/deploypop/v/0.5.0) 重新下载的包与测试包逐字节一致。用 [Skill 0.6.0](https://github.com/deploypop/skills/releases/tag/v0.6.0) 从 GitHub 获取[签名更新](https://github.com/deploypop/skills/releases/tag/v0.7.0)后，静态网页和 Go 模块都能离线预检。更早的技能需要手动安装一次。
 
-Go 预检只检查项目文件。下一步在已启用 Go 的托管环境验证从发布到访客打开网页的全过程。
+Go 预检只检查项目文件。实际发布和公网验证见下文。
+
+### 用 npm CLI 发布 Go 应用
+
+实测用 npm CLI 0.5.0 发布了一个只用标准库的 Go 应用，访客点击按钮能收到新的响应。
+
+在浏览器确认 3 个文件后，线上构建耗时约 34 秒。首页和接口返回的发布 ID、镜像摘要均与 CLI 一致。在 1440、390 和 320 像素宽的浏览器中点击复测，响应编号都发生了变化。
+
+Go 和 Node.js 共用一个后端名额，只有 Node.js 可绑定托管数据库。下一步验证带公开第三方模块的 Go 项目。
 
 ## 2026-12-29
 

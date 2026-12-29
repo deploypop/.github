@@ -14,7 +14,15 @@ We released CLI 0.5.0 and Skill 0.7.0 and verified that the previous Skill can u
 
 The package downloaded from [npm](https://www.npmjs.com/package/deploypop/v/0.5.0) matched the tested archive byte for byte. [Skill 0.6.0](https://github.com/deploypop/skills/releases/tag/v0.6.0) fetched the [signed update](https://github.com/deploypop/skills/releases/tag/v0.7.0) from GitHub. Both static and Go preflight checks then worked offline. Earlier versions need a one-time reinstall.
 
-Go preflight checks project files only. Next we plan to publish a project on a Go-enabled host and open the result as a visitor.
+Go preflight checks project files only. We tested hosted publishing separately below.
+
+### Go deployment with the npm CLI
+
+We published a Go app using CLI 0.5.0 from npm. The app uses only the standard library. Visitors received a fresh response each time they pressed the button.
+
+After browser approval of three files, the hosted build took about 34 seconds. The homepage and API returned the same release ID and image digest as the CLI. Clicking the button produced a new response ID at browser widths of 1440, 390 and 320 pixels.
+
+Go and Node.js share a single backend slot. Only Node.js supports managed databases. Next we plan to test a Go app that imports a public third-party module.
 
 ## 2026-12-29
 
