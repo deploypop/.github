@@ -18,6 +18,8 @@ We also simulated loading placeholders in six dashboard sections. At desktop and
 
 The dashboard prototype now includes app search, deployment filters, failure details, renaming, and simulated domain verification. After an update, we restored a saved copy as a new version and confirmed the original page in preview. Entries without saved files cannot be restored.
 
+The local prototype now connects file selection, a one-hour preview, simulated email verification and a final publishing check. We tested ending the preview early, expiry, resending a code and switching between creating an app and updating one. The draft survived verification. The temporary preview stays in the browser and has no public URL.
+
 We tested the journey from selecting a webpage to trying it as a visitor at seven viewport widths. Email verification and publishing were simulated. The next step is to repeat the test with real sign-in and publishing on a test system.
 
 ## 2026-12-28
