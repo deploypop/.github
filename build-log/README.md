@@ -32,9 +32,11 @@ The proxy sees public module paths and versions. Self-hosted builders default to
 
 ### Agent prompts on the homepage
 
-We tested a new homepage locally with separate prompts for checking files and publishing. The page is not live yet.
+A single prompt now points to an agent guide in the local website build. The public endpoint is not live yet.
 
-We installed the [DeployPop skill](https://github.com/deploypop/skills) for Codex and Claude Code in a temporary user directory. Both installations listed the same four sample files without signing in or uploading. Browser tests covered drag and drop and manual copying when clipboard access was blocked. The next step is to try the full conversation in each client through browser approval and link verification.
+We tested the [DeployPop skill](https://github.com/deploypop/skills) installations for Codex and Claude Code and the temporary CLI setup used without a skill. All three listed the same four sample files. Browser tests covered drag and drop and manual copying when clipboard access was blocked.
+
+We served the guide over local HTTPS and tested the published CLI with a simulated service. Cancellation, timeout and a file change during review each produced zero uploads. A failed homepage check withheld the share link. The next step is to verify the public route and the full conversation in each client.
 
 ## 2026-12-29
 
