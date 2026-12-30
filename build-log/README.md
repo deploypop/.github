@@ -16,6 +16,14 @@ Yesterday’s release still required an email code after Google authorization fo
 
 We created an email account and an app in a temporary database. With simulated Google authorization, the browser showed the existing app immediately and again after refresh. There was no extra code request or duplicate account. The signed release passed platform checks and simulated cancellation callbacks in production. Google remains in external testing. Next we will verify first sign-in and return visits with an approved account.
 
+### My apps waits for session recovery
+
+The fix for the sign-in flash is live. In isolated tests, signed-in visitors never saw the sign-in form during recovery or retry.
+
+My apps used to display the form before restoring the session. It now checks the current device when the panel opens, shows the form only when sign-in is required and offers a retry on connection errors. We delayed the homepage identity check and session responses, then checked each frame during reopening, late replies and retries. The original app remained visible after a refresh with simulated Google authorization.
+
+This was our first website-only production rollout. After signature checks and preview, we replaced the website container. The other seven roles and migration history stayed unchanged. Guest access, keyboard focus return and the deployment guide passed on both public hosts. Restarting the site clears in-memory sessions, so existing users may need to sign in once more. Production rollback remains untested.
+
 ## 2026-12-30
 
 ### CLI and signed Skill release
