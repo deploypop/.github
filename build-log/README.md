@@ -40,6 +40,12 @@ The desktop and mobile prompts in both languages linked to the same guide. Using
 
 The first rollout stopped when the release tool tried to stop a retired container that had already been removed. We restored the signed site and fixed that step before switching again. In a separate simulation, cancelling, timing out or changing files during review prevented upload. A failed homepage check withheld the share link. Two hosts verified the certificate and the contents of both pages. A first-time sign-in and full deployment in a second client remain untested.
 
+### Reproducible website builds
+
+A clean checkout now builds the homepage, dashboard, website service and design system together. The standalone website archive matched the one produced by the full platform packaging process byte for byte.
+
+The 19 website tests passed, and browser checks covered 79 components and 356 presets. We also [updated the release tool](https://github.com/deploypop/server/commit/05e358a600f7a86aab2a6a61773d9daf6fbdd15b) to handle an already removed website container and verify separately signed ingress changes. This repository change did not trigger a production rollout.
+
 ## 2026-12-29
 
 ### Preview and publishing prototype
