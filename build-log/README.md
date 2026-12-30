@@ -46,6 +46,12 @@ A clean checkout now builds the homepage, dashboard, website service and design 
 
 The 19 website tests passed, and browser checks covered 79 components and 356 presets. We also [updated the release tool](https://github.com/deploypop/server/commit/05e358a600f7a86aab2a6a61773d9daf6fbdd15b) to handle an already removed website container and verify separately signed ingress changes. This repository change did not trigger a production rollout.
 
+### Website-only releases
+
+We opened the [website code](https://github.com/deploypop/website) under MIT. Website-only releases and rollbacks passed an isolated rehearsal. The production release tool has yet to be upgraded.
+
+We cloned the public repository without signing in, signed a release manifest with a temporary key and checked both hostnames against the packaged Node service on loopback. The homepage and agent guide matched the reviewed hashes. We simulated SSH, image builds and container changes. The [release tool](https://github.com/deploypop/server/blob/main/deploy/platform/managed.md#website-only) requested one website build and kept the other seven roles unchanged. We also simulated a failed check and an interrupted switch. A real container switch still needs a separate maintenance window.
+
 ## 2026-12-29
 
 ### Preview and publishing prototype
