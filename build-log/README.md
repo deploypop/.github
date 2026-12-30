@@ -52,13 +52,15 @@ We opened the [website code](https://github.com/deploypop/website) under MIT. We
 
 We cloned the public repository without signing in, signed a release manifest with a temporary key and checked both hostnames against the packaged Node service on loopback. The homepage and agent guide matched the reviewed hashes. We simulated SSH, image builds and container changes. The [release tool](https://github.com/deploypop/server/blob/main/deploy/platform/managed.md#website-only) requested one website build and kept the other seven roles unchanged. We also simulated a failed check and an interrupted switch. A real container switch still needs a separate maintenance window.
 
-### Social sign-in rehearsal
+### Google and GitHub sign-in buttons
 
-We enabled Google and GitHub together in an isolated test. Live sign-in callbacks are still untested.
+The main site now offers Google in test mode and GitHub. Both buttons opened the provider’s sign-in page. Signing in with a real account remains untested.
 
 We simulated authorization responses from Google, GitHub and WeChat. In local browser tests, closing My apps or refreshing the page kept the user signed in. A selected site stayed on the device through authorization and still required explicit approval before upload. With a local API and a disposable database, we verified that email sign-in restored the same app list without another code. We also checked that matching email addresses alone could not link an existing account and that a revoked account could not sign back in.
 
 With the Google test client and the GitHub app configured, the website offered both options. We checked the callback address and requested permissions in each sign-in link. The API returned only the site origin and public client IDs. WeChat registration is on hold.
+
+Before switching, we restored backups in isolated databases and verified the upgrade and compatible recovery package. After the migration, the main site retained email codes and the original host offered email only. Both sites initially timed out in our browser test. With a longer timeout, the English and Chinese homepages and deployment guides passed. We checked the sign-in form at four widths, opened each provider’s page and cancelled. Both live callbacks handled simulated denials and rejected repeat requests. Next we will test signing in, linking and returning with approved accounts. Google remains in external testing.
 
 ## 2026-12-29
 
