@@ -10,7 +10,7 @@
 
 ![管理机、构建机和运行机分别在发布和访问时做什么。](001-overview.zh-CN.png)
 
-- [第三方登录](../build-log/README.zh-CN.md#google-和-github-登录入口上线)已在主站显示 Google（外部测试）和 GitHub 入口。实测可打开授权页并取消，真实账号登录待验证，微信暂缓。
+- [第三方登录](../build-log/README.zh-CN.md#google-和-github-登录入口上线)已在主站显示 Google（外部测试）和 GitHub 入口。[Google 免重复收码](../build-log/README.zh-CN.md#google-登录直接进入原工作区)已上线，原工作区恢复已在隔离环境验证，真实账号登录待验证，微信暂缓。
 - **已上线**　首次验证邮箱即可免费注册，每个账号可发布 10 个静态网页和 1 个后端应用（Node.js 或 Go），只有 Node.js 可绑定托管数据库。应用公开访问，访客无需登录。[我的应用](../build-log/README.zh-CN.md#按天查看访问量和设备分布)可按天查看近七天的浏览、访客估算和设备分布。
 - **独立域名**　每个已发布应用可[绑定一个域名](../build-log/README.zh-CN.md#绑定独立域名)。HTTPS 已通过隔离验证，第三方域名公网证书待实测。
 - **平台升级**　[管理员签名升级](../build-log/README.zh-CN.md#用自己的-cli-升级平台)已通过线上验收。跨数据库迁移的回退仅在隔离环境验证。

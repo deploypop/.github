@@ -6,6 +6,16 @@
 
 These notes record tests and limitations at the time of each experiment. For the current release flow, see the [architecture walkthrough](../architecture/003-release.en.md).
 
+## 2026-12-31
+
+### Google sign-in without a second code
+
+Google sign-in now skips the extra email code for eligible accounts. An isolated test restored the original app list. Real account sign-in remains unverified.
+
+Yesterday’s release still required an email code after Google authorization for an existing email account. A verified Gmail or Google Workspace address can now link to the matching account and open its workspace if no other Google identity is linked. New users can still register directly. Existing bindings cannot be replaced. Addresses outside Google’s authority still require verification. GitHub sign-in is unchanged.
+
+We created an email account and an app in a temporary database. With simulated Google authorization, the browser showed the existing app immediately and again after refresh. There was no extra code request or duplicate account. The signed release passed platform checks and simulated cancellation callbacks in production. Google remains in external testing. Next we will verify first sign-in and return visits with an approved account.
+
 ## 2026-12-30
 
 ### CLI and signed Skill release
