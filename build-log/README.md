@@ -54,11 +54,11 @@ We cloned the public repository without signing in, signed a release manifest wi
 
 ### Social sign-in rehearsal
 
-We tested Google, GitHub and WeChat sign-in with simulated provider responses. Live authorization is still pending.
+We enabled Google and GitHub together in an isolated test. Live sign-in callbacks are still untested.
 
-In local browser tests, closing My apps or refreshing the page kept the user signed in. A selected site stayed on the device through authorization and still required explicit approval before upload. With a local API and a disposable database, we verified that email sign-in restored the same app list without another code. We also checked that matching email addresses alone could not link an existing account and that a revoked account could not sign back in.
+We simulated authorization responses from Google, GitHub and WeChat. In local browser tests, closing My apps or refreshing the page kept the user signed in. A selected site stayed on the device through authorization and still required explicit approval before upload. With a local API and a disposable database, we verified that email sign-in restored the same app list without another code. We also checked that matching email addresses alone could not link an existing account and that a revoked account could not sign back in.
 
-We registered the Google test client and checked the GitHub app settings. An isolated API run enabled Google alone and returned only the site origin and public client ID. Live sign-in with Google and GitHub still needs testing. WeChat registration is on hold.
+With the Google test client and the GitHub app configured, the website offered both options. We checked the callback address and requested permissions in each sign-in link. The API returned only the site origin and public client IDs. WeChat registration is on hold.
 
 ## 2026-12-29
 
