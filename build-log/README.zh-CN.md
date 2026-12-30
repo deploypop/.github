@@ -30,6 +30,12 @@ CLI 0.5.1 和签名 Skill 0.7.1 已发布，实测新版能针对 Go 构建失�
 
 代理可见公开模块名和版本。自建环境默认离线，请先核对[模块来源](https://github.com/deploypop/server/blob/main/docs/build.md#go-modules)。Go 和 Node.js 共用一个后端名额，只有 Node.js 可绑定托管数据库。下一步检查代理不可用时的用户提示。
 
+### 官网里的 Agent 指令
+
+本机实测可在新版官网分别复制检查指令和发布指令，新版尚未上线。
+
+在临时用户目录分别为 Codex 和 Claude Code 安装了 [DeployPop Skill](https://github.com/deploypop/skills)。两次预检都列出相同的四个示例文件，无需登录，没有上传。浏览器测试覆盖了文件拖放和剪贴板被拒后的手动复制。下一步在两个客户端里分别走完项目对话、浏览器确认和网址验收。
+
 ## 2026-12-29
 
 ### 网页预览和发布原型

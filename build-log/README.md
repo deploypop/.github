@@ -30,6 +30,12 @@ Using CLI 0.5.1 from npm, we added a public UUID dependency to the same app. The
 
 The proxy sees public module paths and versions. Self-hosted builders default to offline operation. Check the [module source](https://github.com/deploypop/server/blob/main/docs/build.md#go-modules) before building. Go and Node.js share a single backend slot. Only Node.js supports managed databases. Next we plan to check the guidance users see during a proxy outage.
 
+### Agent prompts on the homepage
+
+We tested a new homepage locally with separate prompts for checking files and publishing. The page is not live yet.
+
+We installed the [DeployPop skill](https://github.com/deploypop/skills) for Codex and Claude Code in a temporary user directory. Both installations listed the same four sample files without signing in or uploading. Browser tests covered drag and drop and manual copying when clipboard access was blocked. The next step is to try the full conversation in each client through browser approval and link verification.
+
 ## 2026-12-29
 
 ### Preview and publishing prototype
