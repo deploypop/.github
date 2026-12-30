@@ -32,13 +32,13 @@ The proxy sees public module paths and versions. Self-hosted builders default to
 
 ### Agent prompts on the homepage
 
-We used the prompt copied from the live homepage to publish a sample after browser approval. The apex domain is still pending.
+The [homepage](https://deploypop.com/) and the [agent guide](https://deploypop.com/deploy) are live on the apex domain. A prompt copied from the original site led to a verified deployment after browser approval.
 
 We tested the [DeployPop skill](https://github.com/deploypop/skills) installations for Codex and Claude Code and the temporary CLI setup used without a skill. All three listed the same four sample files. Browser tests covered drag and drop and manual copying when clipboard access was blocked.
 
 The desktop and mobile prompts in both languages linked to the same guide. Using the installed skill, we published a pace calculator and opened it as a visitor at 1440 and 390 pixels. Changing the distance from 5 to 10 km for a 30-minute run changed the pace from 6 to 3 minutes per km.
 
-The first rollout stopped when the release tool tried to stop a retired container that had already been removed. We restored the signed site and fixed that step before switching again. In a separate simulation, cancelling, timing out or changing files during review prevented upload. A failed homepage check withheld the share link. Next we’ll check the apex domain and repeat the full flow in a second client.
+The first rollout stopped when the release tool tried to stop a retired container that had already been removed. We restored the signed site and fixed that step before switching again. In a separate simulation, cancelling, timing out or changing files during review prevented upload. A failed homepage check withheld the share link. Two hosts verified the certificate and the contents of both pages. A first-time sign-in and full deployment in a second client remain untested.
 
 ## 2026-12-29
 
