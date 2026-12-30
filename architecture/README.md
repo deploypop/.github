@@ -10,6 +10,7 @@ Creators can upload static sites in the browser or use the CLI and Skill for sta
 
 ![The control, build and runtime hosts serve two paths, publishing and visiting.](001-overview.en.png)
 
+- [Third-party sign-in](../build-log/README.md#social-sign-in-rehearsal) passed with simulated responses. Live Google, GitHub and WeChat authorization is pending.
 - **Available now** — Verify your email to publish 10 static sites and one Node.js or Go app for free. Managed databases require Node.js. Visitors need no account. [My Apps](../build-log/README.md#daily-traffic-and-device-breakdown) shows views, estimated visitors and devices for each of the last seven days.
 - **Custom domains** — [Connect one domain](../build-log/README.md#connect-a-custom-domain) per published app. HTTPS was tested with a private CA. Public issuance for a third-party domain is pending verification.
 - **Platform upgrades** — [Signed upgrades](../build-log/README.md#upgrading-deploypop-with-its-own-cli) passed live checks. Rollback across a database change was tested in isolation.

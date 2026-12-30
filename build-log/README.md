@@ -52,6 +52,14 @@ We opened the [website code](https://github.com/deploypop/website) under MIT. We
 
 We cloned the public repository without signing in, signed a release manifest with a temporary key and checked both hostnames against the packaged Node service on loopback. The homepage and agent guide matched the reviewed hashes. We simulated SSH, image builds and container changes. The [release tool](https://github.com/deploypop/server/blob/main/deploy/platform/managed.md#website-only) requested one website build and kept the other seven roles unchanged. We also simulated a failed check and an interrupted switch. A real container switch still needs a separate maintenance window.
 
+### Social sign-in rehearsal
+
+We tested Google, GitHub and WeChat sign-in with simulated provider responses. Live authorization is still pending.
+
+In local browser tests, closing My apps or refreshing the page kept the user signed in. A selected site stayed on the device through authorization and still required explicit approval before upload. With a local API and a disposable database, we verified that email sign-in restored the same app list without another code. We also checked that matching email addresses alone could not link an existing account and that a revoked account could not sign back in.
+
+Next we need to register the provider apps and test their real callbacks, including WeChat QR sign-in on a phone.
+
 ## 2026-12-29
 
 ### Preview and publishing prototype
