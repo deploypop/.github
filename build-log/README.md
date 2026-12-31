@@ -24,6 +24,14 @@ My apps used to display the form before restoring the session. It now checks the
 
 This was our first website-only production rollout. After signature checks and preview, we replaced the website container. The other seven roles and migration history stayed unchanged. Guest access, keyboard focus return and the deployment guide passed on both public hosts. Restarting the site clears in-memory sessions, so existing users may need to sign in once more. Production rollback remains untested.
 
+### Runtime settings and outbound HTTPS
+
+We tested selective configuration import locally. Both Node.js and Go reached a public HTTPS endpoint through the new proxy. These features are not live.
+
+The confirmation page lists settings referenced by the app. Authors can select local values, enter missing ones or keep deployed values. The original files stay out of the source archive. Tests covered cancellation, local changes during review, failed updates, rollback and removal in a disposable database.
+
+Both clients received successful responses from a public test site. A mock API also confirmed that a redirect to a private address was blocked. Next we will test secret mounts, networking and startup together in isolated hosted containers, then check application data separately.
+
 ## 2026-12-30
 
 ### CLI and signed Skill release
