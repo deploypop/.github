@@ -26,9 +26,11 @@ This was our first website-only production rollout. After signature checks and p
 
 ### Runtime settings and outbound HTTPS
 
-Runtime settings and public HTTPS are live. We tested sign-in, credential rotation and rollback in an isolated Swarm.
+Skill 0.8.1 is live. Four older versions updated automatically in our tests. Users approve settings at deployment.
 
-Use [CLI 0.6.0](https://github.com/deploypop/cli/releases/tag/v0.6.0) to choose settings for a Node.js or Go app locally. Environment files stay on your computer. Selected values travel separately and reach the app at runtime. Older [Skill](https://github.com/deploypop/skills/releases/tag/v0.8.0) installations need a one-time manual upgrade.
+Use [CLI 0.6.0](https://github.com/deploypop/cli/releases/tag/v0.6.0) to choose settings for a Node.js or Go app locally. Environment files stay on your computer. Selected values travel separately and reach the app at runtime. Runtime settings and public HTTPS are live. We tested sign-in, credential rotation and rollback in an isolated Swarm.
+
+We verified automatic updates to [Skill 0.8.1](https://github.com/deploypop/skills/releases/tag/v0.8.1) from 0.6.0, 0.7.0, 0.7.1 and 0.8.0. The earlier reinstall prompt for 0.8.0 can be ignored. With updates enabled, the next online use at least 24 hours after the last check picks up the release. Neither updates nor previews send configuration values.
 
 The test dashboard stayed online after a failed update and kept its new credential after a code rollback. The sandbox could not resolve the proxy name, and a dynamic address changed on restart. Pinning an address on each app’s network fixed both issues. A temporary production sandbox reached a public HTTPS site and was denied access to internal names and nonstandard ports. Check sign-in and data access in each real app.
 
