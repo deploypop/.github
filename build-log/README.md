@@ -26,11 +26,11 @@ This was our first website-only production rollout. After signature checks and p
 
 ### Runtime settings and outbound HTTPS
 
-We tested selective configuration import locally. Both Node.js and Go reached a public HTTPS endpoint through the new proxy. These features are not live.
+Runtime settings and public HTTPS are live. We tested sign-in, credential rotation and rollback in an isolated Swarm.
 
-The confirmation page lists settings referenced by the app. Authors can select local values, enter missing ones or keep deployed values. The original files stay out of the source archive. Tests covered cancellation, local changes during review, failed updates, rollback and removal in a disposable database.
+Use [CLI 0.6.0](https://github.com/deploypop/cli/releases/tag/v0.6.0) to choose settings for a Node.js or Go app locally. Environment files stay on your computer. Selected values travel separately and reach the app at runtime. Older [Skill](https://github.com/deploypop/skills/releases/tag/v0.8.0) installations need a one-time manual upgrade.
 
-Both clients received successful responses from a public test site. A mock API also confirmed that a redirect to a private address was blocked. Next we will test secret mounts, networking and startup together in isolated hosted containers, then check application data separately.
+The test dashboard stayed online after a failed update and kept its new credential after a code rollback. The sandbox could not resolve the proxy name, and a dynamic address changed on restart. Pinning an address on each app’s network fixed both issues. A temporary production sandbox reached a public HTTPS site and was denied access to internal names and nonstandard ports. Check sign-in and data access in each real app.
 
 ## 2026-12-30
 

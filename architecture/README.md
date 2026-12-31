@@ -10,7 +10,7 @@ Creators can upload static sites in the browser or use the CLI and Skill for sta
 
 ![The control, build and runtime hosts serve two paths, publishing and visiting.](001-overview.en.png)
 
-- [Runtime settings and outbound HTTPS](../build-log/README.md#runtime-settings-and-outbound-https) passed separate local tests. Hosted container integration and rollout are pending.
+- [Runtime settings and outbound HTTPS](../build-log/README.md#runtime-settings-and-outbound-https) are live for Node.js and Go. Verify access and data in each app.
 - **Website-only releases** passed the [first production switch](../build-log/README.md#my-apps-waits-for-session-recovery). Seven other roles and migration history stayed unchanged. Production rollback remains untested.
 - [Third-party sign-in](../build-log/README.md#google-and-github-sign-in-buttons) on the main site offers Google in external testing and GitHub. [Google sign-in without a second code](../build-log/README.md#google-sign-in-without-a-second-code) is live for eligible accounts. Workspace reuse passed in isolation. Real account sign-in is pending. WeChat is on hold.
 - **Available now** — Verify your email to publish 10 static sites and one Node.js or Go app for free. Managed databases require Node.js. Visitors need no account. [My Apps](../build-log/README.md#daily-traffic-and-device-breakdown) shows views, estimated visitors and devices for each of the last seven days.
