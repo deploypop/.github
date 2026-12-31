@@ -34,6 +34,12 @@ We verified automatic updates to [Skill 0.8.1](https://github.com/deploypop/skil
 
 The test dashboard stayed online after a failed update and kept its new credential after a code rollback. The sandbox could not resolve the proxy name, and a dynamic address changed on restart. Pinning an address on each app’s network fixed both issues. A temporary production sandbox reached a public HTTPS site and was denied access to internal names and nonstandard ports. Check sign-in and data access in each real app.
 
+### Recovering an upload receipt
+
+In an isolated test, the CLI recovered a queued release after three lost responses with no extra upload. This change is not live yet.
+
+We dropped the responses after creating the app, registering the release and accepting the ZIP. Running the command again left one app, one release, one upload and one build job. The test stopped at the queue. Separate browser tests covered interrupted progress checks and distinguished cancellation from failure.
+
 ## 2026-12-30
 
 ### CLI and signed Skill release
